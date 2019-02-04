@@ -2,7 +2,7 @@
 **1.** Press `L+R` (`DOWN+B` NESCEC ) to open Option Menu and navigate to `Themes`
 ![om_selector](https://i.imgur.com/XUXGCCO.png)
 
-**2.**  Select your theme
+**2.**  Once on theme menu you should press `Refresh` and select your theme
 
 ![first usage](https://i.imgur.com/vwOSAbs.png)
 
@@ -15,13 +15,13 @@ _note: Theme Selector will remove the theme matching your region, keeping only t
 **3.** After you select your theme, the console will reboot and activate a settings option, so you can activate theme randomizer, audio randomizer and uninstall
 
 ![settings](https://i.imgur.com/qcO1Cz4.png)
-### Adding extra themes offline
-**1.** Download the themes from ModMyClassic [repository](http://hakchicloud.com/Hakchi_Themes/themes/).
+### Adding extra themes
+**4.** Download the themes from ModMyClassic [repository](http://hakchicloud.com/Hakchi_Themes/themes/).
 ![ModMyClassic](https://i.imgur.com/qmOkMat.png)
 **_please notice that themes are identified with a system prefix (NES for NESCE, SNES for SNESCE and SHONEN for Famicom Anniversary)_**
 
-**2.** Place the `*.tar.gz` files inside your themes directory `/media/hakchi/themes/system` or  `/var/lib/hakchi/rootfs/usr/share/themes/system`
+**5.** Place the `*.tar.gz` files inside your themes directory `/media/hakchi/themes/system` or  `/var/lib/hakchi/rootfs/usr/share/themes/system`
 
 ![offline usb](https://i.imgur.com/icAuKN5.png)
 
-**3. ** redo steps 1 and 2 from [Usage: Offline](https://github.com/DefKorns/om_theme-selector/wiki/Usage/_edit#usage-offline)
+**6. ** redo steps 1 to 3
