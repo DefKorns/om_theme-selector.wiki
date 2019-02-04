@@ -30,4 +30,4 @@ It will ask you to `press B` when the process finishes
 
 **8.** After you select your theme, the console will reboot and activate a settings option, so you can activate theme randomizer, audio randomizer and uninstall
 
-![settings](https://i.imgur.com/vGDWwj2.png)
+![settings](https://i.imgur.com/CVAC0V2.png)
