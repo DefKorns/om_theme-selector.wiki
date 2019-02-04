@@ -26,8 +26,8 @@ It will ask you to `press B` when the process finishes
 
 **7.** At this point you should see all your downloaded themes 
 
-![themes in folder](https://i.imgur.com/vyTYWSs.png)
+![themes in folder](https://i.imgur.com/CVAC0V2.png)
 
 **8.** After you select your theme, the console will reboot and activate a settings option, so you can activate theme randomizer, audio randomizer and uninstall
 
-![settings](https://i.imgur.com/CVAC0V2.png)
+![settings](https://i.imgur.com/yelzOGb.png)
