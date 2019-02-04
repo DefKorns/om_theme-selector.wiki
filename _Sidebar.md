@@ -1,8 +1,12 @@
 <ul>
-  <li>Top level page
+  <li>[Home](https://github.com/DefKorns/om_theme-selector/wiki)
     <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
+      <li>[Installation](https://github.com/DefKorns/om_theme-selector/wiki/Installation)</li>
+      <li>USAGE
+          <ul>
+<li>[Offline](https://github.com/DefKorns/om_theme-selector/wiki/Offline:-Usage)</li>
+</ul>
+      </li>
     </ul>
   </li>
 </ul>
