@@ -24,4 +24,4 @@ _note: Theme Selector will remove the theme matching your region, keeping only t
 
 ![offline usb](https://i.imgur.com/icAuKN5.png)
 
-**6. ** redo steps 1 to 3
+**6.** redo steps 1 to 3
