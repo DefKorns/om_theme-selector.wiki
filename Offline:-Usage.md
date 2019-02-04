@@ -18,7 +18,7 @@ _note: Theme Selector will remove the theme matching your region, keeping only t
 ### Adding extra themes
 **4.** Download the themes from ModMyClassic [repository](http://hakchicloud.com/Hakchi_Themes/themes/).
 ![ModMyClassic](https://i.imgur.com/qmOkMat.png)
-**_please notice that themes are identified with a system prefix (NES for NESCE, SNES for SNESCE and SHONEN for Famicom Anniversary)_**
+_please notice that themes are identified with a system prefix (NES for NESCE, SNES for SNESCE and SHONEN for Famicom Anniversary)_
 
 **5.** Place the `*.tar.gz` files inside your themes directory `/media/hakchi/themes/system` or  `/var/lib/hakchi/rootfs/usr/share/themes/system`
 
