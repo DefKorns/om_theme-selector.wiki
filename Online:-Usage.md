@@ -13,24 +13,21 @@
 **4.** Select the theme you want to download (you have a bundle with all of them but keep in mint that is over 90Mb, **not** suitable for NAND)
 ![download theme](https://i.imgur.com/SMwflpw.png)
 
-![first usage](https://i.imgur.com/vwOSAbs.png)
+**5.** You'll see a console output with the log of the process
+![downlaod CT](https://i.imgur.com/LpcJqIt.png)
 
-If you don't have, already any themes on your NAND or USB, it should only show 2 themes. at this point if you select a theme it will be your default theme for the entire system.
+It will ask you to `press B` when the process finishes
 
-_note: Theme Selector will remove the theme matching your region, keeping only the other two original themes, in my case removed the european theme, since i have an european console_
+![B to back](https://i.imgur.com/LBN44Fy.png)
+
+**6.** Now return to the theme menu by selecting `back`
+
+![return to main](https://i.imgur.com/VIfSlZg.png)
+
+**7.** At this point you should see all your downloaded themes 
 
 ![themes in folder](https://i.imgur.com/vyTYWSs.png)
 
-**3.** After you select your theme, the console will reboot and activate a settings option, so you can activate theme randomizer, audio randomizer and uninstall
+**8.** After you select your theme, the console will reboot and activate a settings option, so you can activate theme randomizer, audio randomizer and uninstall
 
 ![settings](https://i.imgur.com/qcO1Cz4.png)
-### Adding extra themes
-**4.** Download the themes from ModMyClassic [repository](http://hakchicloud.com/Hakchi_Themes/themes/).
-![ModMyClassic](https://i.imgur.com/qmOkMat.png)
-_please notice that themes are identified with a system prefix (NES for NESCE, SNES for SNESCE and SHONEN for Famicom Anniversary)_
-
-**5.** Place the `*.tar.gz` files inside your themes directory `/media/hakchi/themes/system` or  `/var/lib/hakchi/rootfs/usr/share/themes/system`
-
-![offline usb](https://i.imgur.com/icAuKN5.png)
-
-**6.** Redo steps 1 to 3
