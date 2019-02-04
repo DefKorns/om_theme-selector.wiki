@@ -1,5 +1,7 @@
 If you are like me and have tons of games organized with tons of system folders... Wouldn't be nice if you could have a theme associated with each system? Now you can, just create your own theme and add it to the HMOD or directly to your USB/SD theme folder.
 
+**On this version the theme is applied to all it's subfolders!**
+
 ### How To
 Lets take my folder structure as an example
 
