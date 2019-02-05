@@ -14,6 +14,7 @@ The only way i can diagnose what is going on is if you send me a  module report 
 ![module report](https://i.imgur.com/XU56qXC.png)
 
 **2.** Open a [issue](https://github.com/DefKorns/om_theme-selector/issues)
+
 **3.** Add your comment and attach the module report
 ![attach report](https://i.imgur.com/miZLy39.png)
 
