@@ -9,7 +9,7 @@ This option activates a modified version of `advanced_music_hack.hmod` (by Bslen
 
 Simply create a `menu_music` folder inside `/media/hakchi` and place your wav files inside.
 
-Music files should be in **PCM** format, the naming of the music can be whatever you want as long  **it don't have spaces** and the extension is `.wav`.
+Music files should be in **PCM** format, the naming of the music can be whatever you want as long  **it doesn't have any spaces** and the extension is `.wav`.
 
 > **Note:** If you want to use this with NAND instead of USB, just use FTP to `/var/lib/hakchi/rootfs/usr/share/menu_music`
 
