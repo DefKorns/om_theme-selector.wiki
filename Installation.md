@@ -1,3 +1,4 @@
+## Before you proceed, make sure you synced games at least once. This procedure is necessary for hakchi to create all the directories inside you console!!!
 In order to install this mod you'll need a couple of things.
 
 * [Hakchi 3.5.0 >=](https://github.com/TeamShinkansen/hakchi2/releases/latest)
