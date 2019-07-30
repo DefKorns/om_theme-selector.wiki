@@ -13,7 +13,7 @@ In order to install this mod you'll need a couple of things.
 **2. Place it on your `hackchice/user_mods/` folder:**
 ![user_mods](https://i.imgur.com/uBif2oe.png)
 
-**3. Install options menu with Hackchi as you normally would:**
+**3. Install options menu with Hakchi as you normally would:**
 
 ![om installation](https://i.imgur.com/6M6hLqO.png)
 
