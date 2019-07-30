@@ -22,6 +22,6 @@ In order to install this mod you'll need a couple of things.
 ![wifi installation](https://i.imgur.com/EaSDKgI.png)
 follow the instructions on the wifi mod
 
-**5. Download and Install Options Menu - Theme Selector from Hakchi Mod Store or github**
+**5. Download and Install Options Menu - Theme Selector from github**
 
 Now you're ready to start 
