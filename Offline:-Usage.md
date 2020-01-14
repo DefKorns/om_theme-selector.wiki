@@ -16,7 +16,7 @@ _note: Theme Selector will remove the theme matching your region, keeping only t
 
 ![settings](https://i.imgur.com/qcO1Cz4.png)
 ### Adding extra themes
-**4.** Download the themes from ModMyClassic [repository](http://hakchicloud.com/Hakchi_Themes/themes/).
+**4.** Download the themes from ModMyClassic [repository](https://classicmodscloud.com/Hakchi_Themes/themes/).
 ![ModMyClassic](https://i.imgur.com/qmOkMat.png)
 _please notice that themes are identified with a system prefix (NES for NESCE, SNES for SNESCE and SHONEN for Famicom Anniversary)_
 
