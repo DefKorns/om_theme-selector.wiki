@@ -10,7 +10,8 @@
 
 ![update theme list](https://i.imgur.com/3baWONY.png)
 
-**4.** Select the theme you want to download (you have a bundle with all of them but keep in mint that is over 90Mb, **not** suitable for NAND)
+**4.** Select the theme you want to download (you have a bundle with all of them but keep in mint that is over 400Mb, **not** suitable for NAND)
+
 ![download theme](https://i.imgur.com/SMwflpw.png)
 
 **5.** You'll see a console output with the log of the process
