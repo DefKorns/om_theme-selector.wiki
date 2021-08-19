@@ -1,9 +1,18 @@
 ## Before you proceed, make sure you synced games at least once. This procedure is necessary for hakchi to create all the directories inside you console!!!
+
+### Pre-Requisites 
 In order to install this mod you'll need a couple of things.
 
+**Download**
 * [Hakchi 3.5.0 >=](https://github.com/TeamShinkansen/hakchi2/releases/latest)
 * [Options Menu v1.3.4](https://github.com/CompCom/OptionsMenu/releases/latest)
 * [Hakchi Wi-Fi mod (WPA Supplicant)](https://hakchi.net/hakchi/hmods/wpa-supplicant.hmod)
+
+**Activate these to options on Hakchi Settings (IMPORTANT!!)**
+* Separate games storage
+* Separate games for multiboot
+
+![Hakchi settings](https://i.imgur.com/Nsefv8f.png)
 
 ### Installation
 **1. Download the latest version of Options Menu:**
@@ -26,6 +35,8 @@ In order to install this mod you'll need a couple of things.
 
 ![wifi installation](https://i.imgur.com/tJfREVX.png)
 
-**5. Download and Install Options Menu - Theme Selector from github**
+**5. Download and Install _Options Menu - Theme Selector_ from github**
+
+Check steps 2 and 3
 
 Now you're ready to start 
