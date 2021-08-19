@@ -35,8 +35,6 @@ In order to install this mod you'll need a couple of things.
 
 ![wifi installation](https://i.imgur.com/tJfREVX.png)
 
-**5. Download and Install _Options Menu - Theme Selector_ from github**
-
-Check steps 2 and 3
+**5. Download and Install _Options Menu - Theme Selector_ from github** (steps 2 and 3)
 
 Now you're ready to start 
