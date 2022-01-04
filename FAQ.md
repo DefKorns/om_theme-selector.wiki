@@ -18,3 +18,12 @@ The only way i can diagnose what is going on is if you send me a  module report 
 **3.** Add your comment and attach the module report
 ![attach report](https://i.imgur.com/miZLy39.png)
 
+### I press and **HOLD** `L+R` (`DOWN + B` on NESCE) and nothing happens.
+
+This is a known issue with [CompCom's Options Menu](https://github.com/CompCom/OptionsMenu) and the latest [Hakchi2 CE](https://github.com/TeamShinkansen/Hakchi2-CE/releases). For some reason the init script form the mod isn't loaded.
+First of all check if [CompCom's Options Menu](https://github.com/CompCom/OptionsMenu) is installed. If so, proceed to open telnet
+image here
+/etc/init.d/S8103OptionsMenu restart
+image here
+Now you should be able to open [CompCom's Options Menu](https://github.com/CompCom/OptionsMenu)
+
