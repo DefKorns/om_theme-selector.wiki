@@ -16,14 +16,27 @@ The only way i can diagnose what is going on is if you send me a  module report 
 **2.** Open a [issue](https://github.com/DefKorns/om_theme-selector/issues)
 
 **3.** Add your comment and attach the module report
+
 ![attach report](https://i.imgur.com/miZLy39.png)
 
 ### I press and **HOLD** `L+R` (`DOWN + B` on NESCE) and nothing happens.
 
 This is a known issue with [CompCom's Options Menu](https://github.com/CompCom/OptionsMenu) and the latest [Hakchi2 CE](https://github.com/TeamShinkansen/Hakchi2-CE/releases). For some reason the init script form the mod isn't loaded.
-First of all check if [CompCom's Options Menu](https://github.com/CompCom/OptionsMenu) is installed. If so, proceed to open telnet
-image here
-/etc/init.d/S8103OptionsMenu restart
-image here
+
+First of all check if [CompCom's Options Menu](https://github.com/CompCom/OptionsMenu) is installed. 
+
+![install extra modules](https://i.imgur.com/ZHbWsmg.png)
+
+![installed module](https://i.imgur.com/Hbfe141.png)
+
+*When a module is installed it will be with gray text*
+
+If so, proceed to open telnet
+
+![telnet](https://i.imgur.com/RIyicy9.png)
+
+And add the following command
+`/etc/init.d/S8103OptionsMenu restart` press **ENTER**
+
 Now you should be able to open [CompCom's Options Menu](https://github.com/CompCom/OptionsMenu)
 
