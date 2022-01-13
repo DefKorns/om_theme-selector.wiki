@@ -23,7 +23,7 @@ You can also add custom assets.
 There isn't much to say about this, it's very straight forward.
 
 1. Enter `DiY Theme` and enter one of it's submenus.
-![diy theme](https://i.imgur.com/yGl2X7z.png)
+![diy theme](https://i.imgur.com/0eooVpR.png)
 
 2. Select the asset you want.
 ![list assets](https://i.imgur.com/I58yZxs.png)
