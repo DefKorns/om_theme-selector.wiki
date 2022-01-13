@@ -15,4 +15,5 @@ DiY Theme a few options depending on the system you have, SNESCE (7 options) and
 
 ## How-To
 ![diy theme](https://i.imgur.com/yGl2X7z.png)
+
 When you first enter each option, you'll see a `LOADING ASSETS...` message, keep in mind that this may take a while (2-3 minutes) depending on the number of themes you have.
