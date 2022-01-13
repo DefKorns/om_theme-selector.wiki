@@ -34,7 +34,7 @@ Same as above, this option activates the ability to add custom audio to your the
 > **Note:** This only works with themes without any audio files.
 
 ### Uninstall Scripts
-![uninstall](https://i.imgur.com/sCZyMlS.png)
+![uninstall](https://i.imgur.com/90MY3xv.png)
 
 If selected it will remove the scripts from `/etc/preinit.d/` restoring your system default theme.
 
