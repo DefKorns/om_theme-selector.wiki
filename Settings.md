@@ -1,3 +1,6 @@
+On this menu you will activate/deactivate Theme Selector's options.
+![settings](https://i.imgur.com/kJVhj0z.png)
+
 ## On this menu you can toggle `on/off` Theme and Audio Randomizer
 
 ### Audio Randomizer
