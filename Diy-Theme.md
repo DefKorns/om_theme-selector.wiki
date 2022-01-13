@@ -20,23 +20,21 @@ You can also add custom assets.
 
 > Note: The assets will keep the name of it's theme. For example the UI `Coregrafx mini Theme` will be listed as `Coregrafx mini Theme`.
 
-![list assets](https://i.imgur.com/I58yZxs.png)
-
 There isn't much to say about this, it's very straight forward.
 
-1. Enter `DiY Theme` and enter one of it's submenus
+1. Enter `DiY Theme` and enter one of it's submenus.
 ![diy theme](https://i.imgur.com/yGl2X7z.png)
 
-2. Select the asset you want
+2. Select the asset you want.
 ![list assets](https://i.imgur.com/I58yZxs.png)
 
-3. Press A to select it and you'll see this screen
+3. Press A to select it and you'll see this screen.
 ![apply asset](https://i.imgur.com/gyQsE6p.png)
 
 4. Repeat steps 2 & 3 for all the assets you want (only one per option).
 ![background](https://i.imgur.com/s5rSsSp.png)
 
-5. Preview the final result of your custom theme
+5. Preview the final result of your custom theme.
 ![prevew diy theme](https://i.imgur.com/LPIaCFf.png)
 
 6. What a ugly thing! Just select a new asset to replace the one you dislike.
@@ -51,5 +49,5 @@ There isn't much to say about this, it's very straight forward.
 9. Your new theme should listed as `Diy Theme` or `Diy Theme-**`.
 ![diytheme-1](https://i.imgur.com/z5xmyKT.png)
 
-10. Enjoy your newly created theme
+10. Enjoy your newly created theme.
 ![final diy theme](https://i.imgur.com/61suma8.png)
