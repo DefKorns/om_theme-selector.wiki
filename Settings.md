@@ -18,12 +18,15 @@ This option allows you to apply a random theme on folder change or every time yo
 
 This option activates a modified version of `advanced_music_hack.hmod` (by [Bslenul](https://github.com/bslenul), [DanTheMan827](https://github.com/DanTheMan827), [Swingflip](https://github.com/swingflip), [https://github.com/ThanosRD](ThanosRD)), that will only work on Home menu.
 
+> **Note:** Instructions on how to do so, please refer to the [Audio Randomizer](https://github.com/DefKorns/om_theme-selector/wiki/Audio-Randomizer) section of the wiki. 
+
 ## Audio Randomizer: All Folders
+> **Note:** This only works with themes without any audio files.
 ![Audio randomizer](https://i.imgur.com/hK9S1zJ.png)
 
 Same as above, this option activates the ability to add custom audio to your themes, but this time allows you to have a random audio track for each folder on your UI.
 
-> **Note:** This only works with themes without any audio files.
+> **Note:** Instructions on how to do so, please refer to the [Audio Randomizer](https://github.com/DefKorns/om_theme-selector/wiki/Audio-Randomizer) section of the wiki. 
 
 ### Uninstall Scripts
 ![uninstall](https://i.imgur.com/90MY3xv.png)
