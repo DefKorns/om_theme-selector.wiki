@@ -1,7 +1,10 @@
 On this menu you will activate/deactivate Theme Selector's options.
+
+### Theme Per Folder
 ![settings](https://i.imgur.com/kJVhj0z.png)
 
-## On this menu you can toggle `on/off` Theme and Audio Randomizer
+This option `enable/disable` the option that allows you to have one theme for each folder on your UI.  
+> **Note:** Instructions on how to do so, please refer to the [Theme Per Folder](https://github.com/DefKorns/om_theme-selector/wiki/Theme-per-folder) section of the wiki. 
 
 ### Audio Randomizer
 ![Audio randomizer](https://i.imgur.com/QNEaIlT.png)
