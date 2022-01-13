@@ -9,7 +9,7 @@
 
 If you don't have, already any themes on your NAND or USB, it should only show 2 themes. at this point if you select a theme it will be your default theme for the entire system.
 
-_note: Theme Selector will remove the theme matching your region, keeping only the other two original themes, in my case removed the european theme, since i have an european console_
+> **Note:** Theme Selector will remove the theme matching your region, keeping only the other two original themes, in my case removed the european theme, since i have an european console_
 
 ![themes in folder](https://i.imgur.com/vyTYWSs.png)
 
