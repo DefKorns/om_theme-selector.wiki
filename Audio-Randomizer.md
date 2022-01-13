@@ -1,4 +1,4 @@
-I don't 
+**Keep in mind that this mod was designed for USB-HOST, as the themes may include audio files and they may get over 10mb. Using in on NAND may cause issues with your system**
 
 ### What we have to do in order to have random audio on my mini? 
 
