@@ -1,4 +1,4 @@
-Keep in mind to use the online features of this mod, you'll need to have [Hakchi Wi-Fi mod (WPA Supplicant)](https://hakchi.net/hakchi/hmods/wpa-supplicant.hmod) installed.
+**Keep in mind to use the online features of this mod, you'll need to have [Hakchi Wi-Fi mod (WPA Supplicant)](https://hakchi.net/hakchi/hmods/wpa-supplicant.hmod) installed.**
  
 **1.** Press `L+R` (`DOWN+B` NESCEC ) to open Option Menu and navigate to `Themes`.
 ![om_selector](https://i.imgur.com/XUXGCCO.png)
