@@ -3,7 +3,7 @@
 ### Audio Randomizer
 ![Audio randomizer](https://i.imgur.com/QNEaIlT.png)
 
-This option activates a modified version of `advanced_music_hack.hmod` (by Bslenul, DanTheMan827, Swingflip, ThanosRD), that will only work on Home menu.
+This option activates a modified version of `advanced_music_hack.hmod` (by [Bslenul](https://github.com/bslenul), [DanTheMan827](https://github.com/DanTheMan827), [Swingflip](https://github.com/swingflip), ThanosRD), that will only work on Home menu.
 
 ### What we have to do in order to make it randomize audio on home menu? 
 
