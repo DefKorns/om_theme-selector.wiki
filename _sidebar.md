@@ -12,6 +12,13 @@
                 </ul>
             </li>
             <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Settings">Settings</a></li>
+            <ul>
+                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Settings#theme-per-folder">Theme per Folder</a></li>
+                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Settings#theme-randomizer">Theme Randomizer</a></li>
+                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Settings#audio-randomizer-home">Audio Randomizer: Home</a></li>
+                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Settings#audio-randomizer-all-folders">Audio Randomizer: All Folders</a></li>
+                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Settings#uninstall-scripts">Uninstall Scripts</a></li>
+            </ul>
             <li><a href="#">Guides</a></li>
             <ul>
                 <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Theme-per-folder">Theme per Folder</a></li>
