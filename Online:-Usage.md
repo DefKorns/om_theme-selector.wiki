@@ -1,4 +1,3 @@
-## Online
 **1.** Press `L+R` (`DOWN+B` NESCEC ) to open Option Menu and navigate to `Themes`.
 ![om_selector](https://i.imgur.com/XUXGCCO.png)
 
