@@ -1,4 +1,5 @@
-## Offline
+**If you don't have Wi-Fi adapter on your mini, this sections covers how to install custom themes on mini using a PC and FTP connection or USB drive**
+
 **1.** Press `L+R` (`DOWN+B` NESCEC ) to open Option Menu and navigate to `Themes`
 ![om_selector](https://i.imgur.com/XUXGCCO.png)
 
