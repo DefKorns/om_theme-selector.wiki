@@ -7,7 +7,9 @@ To start you have 2 options: Use hakchi to capture a screen grab or create your 
 ## Creating preview images for your themes Hakchi
 
 **1. Load the desired theme using Theme Selector.**
+
 **2. Connect the your mini to your PC.**
+
 **3. Open Hakchi.**
 
 ![hakchi](https://i.imgur.com/NYxUVsJ.png)
