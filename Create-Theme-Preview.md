@@ -27,6 +27,7 @@ To start you have 2 options: Use hakchi to capture a screen grab or create your 
 ![save to file](https://i.imgur.com/sEsJzL2.png)
 
 **7. Now you should resize the image to `569x320` using your preferred image editor.**
+
 **8. At this point rename your resized image to the same name as your theme.**
 
 ![rename image](https://i.imgur.com/8KI76hY.png)
