@@ -35,9 +35,11 @@ To start you have 2 options: Use hakchi to capture a screen grab or create your 
 ### 10. Copy the image to the same directory as your themes:
 
 **NAND:** `/usr/share/themes/your-system`
+
 ![themes nand](https://i.imgur.com/0ygfqYA.png)
 
 **USB/SD:** `/media/hakchi/themes/your-system`
+
 ![themes usb](https://i.imgur.com/mIP25Ey.png)
 
 > **Note:** `your-system` should match your mini eg: `nes`, `snes` or `shonen`
