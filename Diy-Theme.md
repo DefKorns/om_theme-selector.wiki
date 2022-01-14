@@ -22,32 +22,32 @@ You can also add custom assets.
 
 There isn't much to say about this, it's very straight forward.
 
-**1. Enter `DiY Theme` and enter one of it's submenus.**
+### 1. Select `DiY Theme` and enter one of it's submenus.
 ![diy theme](https://i.imgur.com/0eooVpR.png)
 
-**2. Select the asset you want.**
+### 2. Select the asset you want.
 ![list assets](https://i.imgur.com/I58yZxs.png)
 
-**3. Press A to select it and you'll see this screen.**
+### 3. Press A to select it and you'll see this screen.
 ![apply asset](https://i.imgur.com/gyQsE6p.png)
 
-**4. Repeat steps 2 & 3 for all the assets you want (only one per option).**
+### 4. Repeat steps 2 & 3 for all the assets you want (only one per option).
 ![background](https://i.imgur.com/s5rSsSp.png)
 
-**5. Preview the final result of your custom theme.**
+### 5. Preview the final result of your custom theme.
 ![prevew diy theme](https://i.imgur.com/LPIaCFf.png)
 
-**6. What a ugly thing! Just select a new asset to replace the one you dislike.**
+### 6. What a ugly combination! Just select a new asset to replace the one you dislike.
 ![ugly theme](https://i.imgur.com/jJ8PI04.png)
 
-**7. Everything ok? Save it.**
+### 7. Everything ok? Save it.
 ![save theme](https://i.imgur.com/LBiCko2.png)
 
-**8. Go back to the main `Theme Selector` screen and press `Refresh`.**
+### 8. Go back to the main `Theme Selector` screen and press `Refresh`.
 ![refresh](https://i.imgur.com/eeNntTT.png)
 
-**9. Your new theme should listed as `Diy Theme` or `Diy Theme-**`.**
+### 9. Your new theme should listed as `Diy Theme` or `Diy Theme-**`.
 ![diytheme-1](https://i.imgur.com/z5xmyKT.png)
 
-**10. Enjoy your newly created theme.**
+### 10. Enjoy your newly created theme.
 ![final diy theme](https://i.imgur.com/61suma8.png)
