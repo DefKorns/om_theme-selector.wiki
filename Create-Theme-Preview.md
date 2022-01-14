@@ -33,6 +33,7 @@ To start you have 2 options: Use hakchi to capture a screen grab or create your 
 ![rename image](https://i.imgur.com/8KI76hY.png)
 
 **9. FTP to your mini using Hakchi**
+
 ![ftp](https://i.imgur.com/U9ZQzs8.png)
 
 **10. Copy the image to the same directory as your themes.**
