@@ -25,6 +25,7 @@
                 <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Audio-Randomizer">Audio Randomizer</a></li>
                 <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Diy-Theme">DiY Theme</a></li>
                 <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Create-Theme-Preview">Create Theme Preview</a></li>
+                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Add-Custom-Assets-to-DiY">Add Custom Assets</a></li>
             </ul>
             <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/FAQ">FAQ</a></li>
         </ul>
