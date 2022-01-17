@@ -9,7 +9,7 @@ To create DiY Themes you can also add your custom assets to Theme Selector and s
 
 ![ftp](https://i.imgur.com/U9ZQzs8.png)
 
-**2. Open the folder for your desired asset (in my case i'll be using mario)**
+**2. Open the folder for your desired asset (in my case i'll be using mario).**
 
 ![mario asset](https://i.imgur.com/TDws9DK.png)
 
