@@ -22,8 +22,12 @@ If you don't have, already any themes on your NAND or USB, it should only show 2
 _please notice that themes are identified with a system prefix (NES for NESCE, SNES for SNESCE and SHONEN for Famicom Anniversary)_
 
 **5.** Place the `*.tar.gz` files inside your themes directory
+
 **USB/SD** `/media/hakchi/themes/system`
+
 **NAND** `/var/lib/hakchi/rootfs/usr/share/themes/system`
+
+> **Note:** where `system` means `nes`, `snes`, `shonen`
 
 ![offline usb](https://i.imgur.com/icAuKN5.png)
 
