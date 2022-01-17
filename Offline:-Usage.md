@@ -23,9 +23,9 @@ _please notice that themes are identified with a system prefix (NES for NESCE, S
 
 **5.** Place the `*.tar.gz` files inside your themes directory
 
-**USB/SD** `/media/hakchi/themes/system`
+**USB/SD:** `/media/hakchi/themes/system`
 
-**NAND** `/var/lib/hakchi/rootfs/usr/share/themes/system`
+**NAND:** `/var/lib/hakchi/rootfs/usr/share/themes/system`
 
 > **Note:** where `system` means `nes`, `snes`, `shonen`
 
