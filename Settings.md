@@ -3,7 +3,7 @@ On this menu you will activate/deactivate Theme Selector's options.
 ## Theme Per Folder
 ![settings](https://i.imgur.com/V5F7ANS.png)
 
-This option `enable/disable` the option that allows you to have one theme for each folder on your UI.  
+This option `enable/disable` the option that allows you to have one theme for each folder on your UI.  Keep in mind that `[X]` means the option is selected.
 > **Note:** Instructions on how to do so, please refer to the [Theme Per Folder](https://github.com/DefKorns/om_theme-selector/wiki/Theme-per-folder) section of the wiki. 
 
 ## Theme Randomizer
