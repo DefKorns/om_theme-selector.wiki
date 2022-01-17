@@ -1,6 +1,6 @@
 To create DiY Themes you can also add your custom assets to Theme Selector and select them to create your own themes.
 
-> **Note:** For this tutorial I won't be covering asset creation, assuming you already know how to do so. Also i'll be using a SNES as example
+> **Note:** For this tutorial I won't be covering asset creation, assuming you already know how to do so. Also i'll be using a SNES as example.
 
 ### 1. Create your own assets.
 
