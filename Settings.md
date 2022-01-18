@@ -28,10 +28,10 @@ Same as above, this option activates the ability to add custom audio to your the
 
 > **Note:** Instructions on how to do so, please refer to the [Audio Randomizer](https://github.com/DefKorns/om_theme-selector/wiki/Audio-Randomizer) section of the wiki. 
 
-### Uninstall Scripts
+### Reset Settings
 ![uninstall](https://i.imgur.com/90MY3xv.png)
 
-Uninstall scripts resets Theme Selector's user-choosen settings, back to the stock settings, in case you messed up anything or get lost in the settings.
+"Reset Settings" will reset Theme Selector's user-choosen settings, back to the stock settings, in case you messed up anything or get lost in the settings.
 
 It will remove the scripts from `/etc/preinit.d/` restoring your system's default theme.
 
