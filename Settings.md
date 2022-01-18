@@ -31,7 +31,9 @@ Same as above, this option activates the ability to add custom audio to your the
 ### Uninstall Scripts
 ![uninstall](https://i.imgur.com/90MY3xv.png)
 
-If selected it will remove the scripts from `/etc/preinit.d/` restoring your system default theme.
+Uninstall scripts resets Theme Selector's user-choosen settings, back to the stock settings, in case you messed up anything or get lost in the settings.
+
+It will remove the scripts from `/etc/preinit.d/` restoring your system's default theme.
 
 > **Note:** This option will **not** delete downloaded themes nor uninstall the mod. To do so use `HakchiCe > Modules > Uninstall extra modules`
 
