@@ -34,6 +34,17 @@
                 <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Guides#add-custom-assets">Add Custom Assets to DiY</a></li>
             </ul>
             <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/FAQ">FAQ</a></li>
+            <ul>
+                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/FAQ#can-i-use-it-with-nand">Can I use it with NAND</a></li>
+                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/FAQ#set-theme-per-folder-what-is-that">Set theme per folder, what is that?</a></li>
+                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/FAQ#what-if-i-want-a-specific-theme-on-my-main-menu">What if I want a specific theme on my main menu?</a></li>
+                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/FAQ#i-own-a-famicomshonensuper-famicom-can-i-install-this">I own a Famicom/Shonen/Super Famicom, can I install this?</a></li>
+                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/FAQ#what-do-you-mean-with-create-a-theme-based-your-existent-theme-resources">What do you mean with "Create a theme based your existent theme resources"?</a></li>
+                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/FAQ#are-themes-from-nes-compatible-with-snes">Are themes from NES compatible with SNES?</a></li>
+                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/FAQ#ive-downloaded-themes-from-the-website-and-im-getting-a-c8-error">I've downloaded themes from the website and I'm getting a C8 error.</a></li>
+                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/FAQ#i-have-a-high-loading-time-when-using-the-theme-randomizer">I have a high loading time when using the Theme Randomizer.</a></li>
+                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/FAQ#i-press-and-hold-lr-down--b-on-nesce-and-nothing-happens">I press and HOLD L+R (DOWN + B on NESCE) and nothing happens.</a></li>
+            </ul>
         </ul>
     </li>
 </ul>
