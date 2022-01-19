@@ -29,7 +29,7 @@
                 </ul>
                 <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Guides#create-theme-preview">Create Theme Preview</a></li>
                 <ul>
-                    <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Guides#creating-preview-images-for-your-themes-hakchi">Creating preview images for your themes Hakchi</a></li>
+                    <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Guides#creating-preview-images-for-your-themes-hakchi">Creating preview images...</a></li>
                 </ul>
                 <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Guides#add-custom-assets">Add Custom Assets</a></li>
             </ul>
