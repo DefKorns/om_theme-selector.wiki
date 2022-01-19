@@ -31,7 +31,7 @@
                 <ul>
                     <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Guides#creating-preview-images-for-your-themes-hakchi">Creating preview images...</a></li>
                 </ul>
-                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Guides#add-custom-assets">Add Custom Assets</a></li>
+                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Guides#add-custom-assets">Add Custom Assets to DiY</a></li>
             </ul>
             <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/FAQ">FAQ</a></li>
         </ul>
