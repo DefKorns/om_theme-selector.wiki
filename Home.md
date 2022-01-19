@@ -48,12 +48,11 @@
 This [Options Menu](https://github.com/CompCom/OptionsMenu/releases/latest) module gives you the possibility to choose your favorite theme and apply it on your NESCE or SNESCE.<br/>
 It includes all the features of it's predecessor and much more
 
-`Click the image below to view it on YouTube.`
-
+`Click the image below to view it on YouTube.`<br/>
 [![Theme Selector - Demo](https://i.imgur.com/cnQpCgT.png)](https://youtu.be/yRUbGssu8ko "Theme Selector - Demo")
 ### Features
 *  Graphical interface to allow you to select themes
-*  Download themes directy from the internet (**Wi-Fi mod required**)
+*  Download themes directly from the internet (**Wi-Fi mod required**)
 *  Theme randomizer (**Off by default**)
 *  Audio randomizer on home folder (**Off by default**)
 *  Set theme per folder (keeping the same the per sub-folder)
