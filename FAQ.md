@@ -30,6 +30,7 @@ All themes where individually packed and tested by me. And they won't be release
 Theme Selector was tested intensively for a few months, and the normal loading time is ~3seconds. Although there where cases that the loading exceeded 7 seconds. 
 
 The only way I can diagnose what is going on is if you send me a  module report from Hakchi.
+
 **1.** Go to your Hakchi CE > Modules > Generate modules report
 
 ![module report](https://i.imgur.com/XU56qXC.png)
