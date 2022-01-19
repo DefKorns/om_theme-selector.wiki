@@ -41,7 +41,7 @@
 </ul>
 
 ## Options Menu - Theme Selector - Read Me
-**This modification is only for use with [CompCom's](https://github.com/CompCom) Options Menu.**
+**This modification is only for use with [CompCom's](https://github.com/CompCom) [Options Menu](https://github.com/CompCom/OptionsMenu/releases/latest).**
 ### HMOD NOT COMPATIBLE WITH EXTERNAL UI.<br/>PREVIOUS VERSIONS OF THEME RANDOMIZER AND ADVANCED MUSIC HACK WILL BE UNINSTALLED.
 
 ### What is it?
