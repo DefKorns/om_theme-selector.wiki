@@ -49,3 +49,113 @@ this-is-kebab-case
 ```
 
 > **Note:** If you want to use this with NAND instead of USB, just use FTP to `/var/lib/hakchi/rootfs/usr/share/music_menu`
+
+## DiY 
+
+This is a new feature for Theme Selector 2.0 which scans your entire theme library for resources and use them to build your own theme.
+DiY Theme a few options depending on the system you have, SNESCE (7 options) and NESCE (3 options).
+
+### Super Nintendo Classic Edition
+* Base UI
+* Background
+* Demo: Character #1 - Mario
+* Demo: Character #2 - Luigi
+* Demo: Pole
+
+### Nintendo/Famicom Classic Edition
+* Base UI
+* Demo: Characters
+* Background Color
+
+## How-To
+When you first enter each option, you'll see a `LOADING ASSETS...` message, keep in mind that this may take a while (2-3 minutes) depending on the number of themes you have.
+
+You can also add custom assets.
+
+> Note: The assets will keep the name of it's theme. For example the UI `Coregrafx mini Theme` will be listed as `Coregrafx mini Theme`.
+
+There isn't much to say about this, it's very straight forward.
+
+### 1. Select `DiY Theme` and enter one of it's submenus.
+![diy theme](https://i.imgur.com/0eooVpR.png)
+
+### 2. Select the asset you want.
+![list assets](https://i.imgur.com/I58yZxs.png)
+
+### 3. Press A to select it and you'll see this screen.
+![apply asset](https://i.imgur.com/gyQsE6p.png)
+
+### 4. Repeat steps 2 & 3 for all the assets you want (only one per option).
+![background](https://i.imgur.com/s5rSsSp.png)
+
+### 5. Preview the final result of your custom theme.
+![prevew diy theme](https://i.imgur.com/LPIaCFf.png)
+
+### 6. What a ugly combination! Just select a new asset to replace the one you dislike.
+![ugly theme](https://i.imgur.com/jJ8PI04.png)
+
+### 7. Everything ok? Save it.
+![save theme](https://i.imgur.com/LBiCko2.png)
+
+### 8. Go back to the main `Theme Selector` screen and press `Refresh`.
+![refresh](https://i.imgur.com/eeNntTT.png)
+
+### 9. Your new theme should listed as `Diy Theme` or `Diy Theme-**`.
+![diytheme-1](https://i.imgur.com/z5xmyKT.png)
+
+### 10. Enjoy your newly created theme.
+![final diy theme](https://i.imgur.com/61suma8.png)
+
+## Theme Preview
+
+So you created your own theme or even downloaded one and on the theme list it only displays the default image or `Diy Theme`. That's because Theme Selector didn't found any artwork for your theme and it's loading default images instead.
+
+To start you have 2 options: Use hakchi to capture a screen grab or create your own artwork.
+
+> **Note:** Theme Selector is configured to accept only **PNG** files and the max size is **569x320**
+
+## Creating preview images for your themes Hakchi
+
+**1. Load the desired theme using Theme Selector.**
+
+**2. Connect the your mini to your PC.**
+
+**3. Open Hakchi.**
+
+![hakchi](https://i.imgur.com/NYxUVsJ.png)
+
+**4. Navigate to `Tools > Take Screenshot` or  Press `F8`.**
+
+![take SS](https://i.imgur.com/4sk8Dql.png)
+
+**5. A new window will popup.**
+
+![ss window](https://i.imgur.com/Kku5lax.png)
+
+**6. Right click on it and select `Save image to file`.**
+
+![save to file](https://i.imgur.com/sEsJzL2.png)
+
+**7. Now you should resize the image to `569x320` using your preferred image editor.**
+
+**8. At this point rename your resized image to the same name as your theme.**
+
+![rename image](https://i.imgur.com/8KI76hY.png)
+
+**9. FTP to your mini using Hakchi**
+
+![ftp](https://i.imgur.com/U9ZQzs8.png)
+
+**10. Copy the image to the same directory as your themes.**
+
+**NAND:** `/usr/share/themes/your-system`
+
+![themes nand](https://i.imgur.com/0ygfqYA.png)
+
+**USB/SD:** `/media/hakchi/themes/your-system`
+
+![themes usb](https://i.imgur.com/mIP25Ey.png)
+
+> **Note:** `your-system` should match your mini eg: `nes`, `snes` or `shonen`
+
+And that's it!
