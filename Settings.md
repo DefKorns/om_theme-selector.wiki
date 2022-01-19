@@ -33,7 +33,7 @@ Same as above, this option activates the ability to add custom audio to your the
 
 "Reset Settings" will reset Theme Selector's user-chosen settings, back to the stock settings, in case you messed up anything or get lost in the settings.
 
-It will remove the scripts from `/etc/preinit.d/` restoring your system's default theme.
+It will remove the scripts from `/etc/preinit.d/` restoring your system's default theme and rebooting afterwards.
 
 > **Note:** This option will **not** delete downloaded themes nor uninstall the mod. To do so use `Hakchi CE > Modules > Uninstall extra modules`
 
