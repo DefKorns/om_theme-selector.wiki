@@ -89,7 +89,7 @@ There isn't much to say about this, it's very straight forward.
 ![background](https://i.imgur.com/s5rSsSp.png)
 
 ### 5. Preview the final result of your custom theme.
-![prevew diy theme](https://i.imgur.com/LPIaCFf.png)
+![preview diy theme](https://i.imgur.com/LPIaCFf.png)
 
 ### 6. What a ugly combination! Just select a new asset to replace the one you dislike.
 ![ugly theme](https://i.imgur.com/jJ8PI04.png)
@@ -120,7 +120,7 @@ To start you have 2 options: Use hakchi to capture a screen grab or create your 
 
 **2. Connect the your mini directly to your PC.**
 
-> **Note:** Even if you use Wi-FI, for this step your mini should be connected directly to your computer, using the USB cable.
+> **Note:** Even if you use Wi-Fi, for this step your mini should be connected directly to your computer, using the USB cable.
 If connected over Wi-Fi, sometimes there's an issue with hakchi and the screenshot tool, that will freeze the console and hakchi too.
 
 **3. Open Hakchi.**
@@ -133,7 +133,7 @@ If connected over Wi-Fi, sometimes there's an issue with hakchi and the screensh
 
 **5. A new window will popup.**
 
-![ss window](https://i.imgur.com/Kku5lax.png)
+![screenshot window](https://i.imgur.com/Kku5lax.png)
 
 **6. Right click on it and select `Save image to file`.**
 
@@ -167,18 +167,18 @@ And that's it!
 
 To create DiY Themes you can also add your custom assets to Theme Selector and select them to create your own themes.
 
-> **Note:** For this tutorial I won't be covering asset creation, assuming you already know how to do so. Also i'll be using a SNES as example.
+> **Note:** For this tutorial I won't be covering asset creation, assuming you already know how to do so. Also I'll be using a SNES as example.
 
 ### 1. Create your own assets.
 
 ### 2. Add assets to Theme Selector
-**1. Using Hakchi FTP into `/etc/options_menu/themes/creator/sprites/assets`.**
+**1. Using Hakchi FTP into `/etc/options menu/themes/creator/sprites/assets`.**
 
 ![ftp](https://i.imgur.com/U9ZQzs8.png)
 
-**2. Open the folder for your desired asset (in my case i'll be using mario).**
+**2. Open the folder for your desired asset (in my case i'll be using Mario).**
 
-![mario asset](https://i.imgur.com/TDws9DK.png)
+![Mario asset](https://i.imgur.com/TDws9DK.png)
 
 **3. Create a folder for your asset.**
 > **Note:** Keep in mind that the folder should not contain any spaces.
