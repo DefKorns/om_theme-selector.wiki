@@ -50,7 +50,7 @@ this-is-kebab-case
 
 > **Note:** If you want to use this with NAND instead of USB, just use FTP to `/var/lib/hakchi/rootfs/usr/share/music_menu`
 
-## DiY 
+## DiY Theme
 
 This is a new feature for Theme Selector 2.0 which scans your entire theme library for resources and use them to build your own theme.
 DiY Theme a few options depending on the system you have, SNESCE (7 options) and NESCE (3 options).
@@ -106,7 +106,7 @@ There isn't much to say about this, it's very straight forward.
 ### 10. Enjoy your newly created theme.
 ![final diy theme](https://i.imgur.com/61suma8.png)
 
-## Theme Preview
+## Create Theme Preview
 
 So you created your own theme or even downloaded one and on the theme list it only displays the default image or `Diy Theme`. That's because Theme Selector didn't found any artwork for your theme and it's loading default images instead.
 
