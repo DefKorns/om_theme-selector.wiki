@@ -1,3 +1,5 @@
+## Table of Contents
+
 <ul>
     <li><a href="https://github.com/DefKorns/om_theme-selector/wiki">Home</a>
         <ul>
