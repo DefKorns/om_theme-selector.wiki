@@ -29,11 +29,11 @@ Same as above, this option activates the ability to add custom audio to your the
 > **Note:** Instructions on how to do so, please refer to the [Audio Randomizer](https://github.com/DefKorns/om_theme-selector/wiki/Audio-Randomizer) section of the wiki. 
 
 ### Reset Settings
-![uninstall](https://i.imgur.com/vX5bRVd.png)
+![reset settings](https://i.imgur.com/H5QJESq.png)
 
-"Reset Settings" will reset Theme Selector's user-choosen settings, back to the stock settings, in case you messed up anything or get lost in the settings.
+"Reset Settings" will reset Theme Selector's user-chosen settings, back to the stock settings, in case you messed up anything or get lost in the settings.
 
 It will remove the scripts from `/etc/preinit.d/` restoring your system's default theme.
 
-> **Note:** This option will **not** delete downloaded themes nor uninstall the mod. To do so use `HakchiCe > Modules > Uninstall extra modules`
+> **Note:** This option will **not** delete downloaded themes nor uninstall the mod. To do so use `Hakchi CE > Modules > Uninstall extra modules`
 
