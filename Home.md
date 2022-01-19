@@ -19,13 +19,19 @@
                 <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Settings#audio-randomizer-all-folders">Audio Randomizer: All Folders</a></li>
                 <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Settings#uninstall-scripts">Reset Settings</a></li>
             </ul>
-            <li><a href="#">Guides</a></li>
+            <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Guides">Guides</a></li>
             <ul>
-                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Theme-per-folder">Theme per Folder</a></li>
-                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Audio-Randomizer">Audio Randomizer</a></li>
-                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Diy-Theme">DiY Theme</a></li>
-                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Create-Theme-Preview">Create Theme Preview</a></li>
-                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Add-Custom-Assets-to-DiY">Add Custom Assets</a></li>
+                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Guides#theme-per-folder">Theme per Folder</a></li>
+                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Guides#audio-randomizer">Audio Randomizer</a></li>
+                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Guides#diy-theme">DiY Theme</a></li>
+                <ul>
+                    <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Guides#how-to-1">How-To</a></li>
+                </ul>
+                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Guides#create-theme-preview">Create Theme Preview</a></li>
+                <ul>
+                    <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Guides#creating-preview-images-for-your-themes-hakchi">Creating preview images for your themes Hakchi</a></li>
+                </ul>
+                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Guides#add-custom-assets">Add Custom Assets</a></li>
             </ul>
             <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/FAQ">FAQ</a></li>
         </ul>
