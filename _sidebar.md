@@ -7,7 +7,7 @@
                     <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Usage#online">Online</a></li>
                     <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Usage#offline">Offline</a></li>
                     <ul>
-                        <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Offline:-Usage#adding-extra-themes">Adding extra themes</a></li>
+                        <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Usage#adding-extra-themes">Adding extra themes</a></li>
                     </ul>
                 </ul>
             </li>
