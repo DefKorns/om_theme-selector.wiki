@@ -119,6 +119,7 @@ To start you have 2 options: Use hakchi to capture a screen grab or create your 
 **1. Load the desired theme using Theme Selector.**
 
 **2. Connect the your mini directly to your PC.**
+
 Even if you use Wi-FI, for this step your mini should be connected directly to your computer, using the USB cable.
 If connected over Wi-Fi, sometimes there's an issue with hakchi and the screenshot tool, that will freeze the console and hakchi too.
 
