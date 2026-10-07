@@ -4,6 +4,8 @@ Open **Themes → Settings**. The Settings entry shows up once you've applied a 
 
 Each option is a switch: select it and press **A** to turn it on or off. Changes apply the next time the console changes folder or reboots.
 
+![Settings](https://raw.githubusercontent.com/wiki/DefKorns/om_theme-selector/images/05_settings.png)
+
 ## Theme Per Folder
 
 Lets each folder (and Home) have its own theme. Turning it on shows **Assign Theme to Folder** right below it, where you choose which theme goes on which folder.

@@ -18,6 +18,8 @@ If your games are organized into folders (one per system, per series...), each f
    - press **A** to pick one from a list.
 4. Leave the screen. The themes are applied the next time you enter each folder.
 
+![Assign Theme to Folder](https://raw.githubusercontent.com/wiki/DefKorns/om_theme-selector/images/06_assign_theme.png)
+
 The preview on the right shows the theme the folder will use and where it comes from:
 
 | Tag | Meaning |
@@ -27,7 +29,11 @@ The preview on the right shows the theme the folder will use and where it comes 
 | **GLOBAL** | The theme applied for the whole console |
 | **BY NAME** | A theme named after this folder (see below) |
 
-Besides your themes, the list has **Random theme** (a different theme each time you enter the folder) and **Original theme** (the console's stock look), and starts with **Automatic**, which clears the folder's assignment.
+![Theme list for a folder](https://raw.githubusercontent.com/wiki/DefKorns/om_theme-selector/images/07_assign_theme_list.png)
+
+The list starts with **Automatic**, which clears the folder's assignment, followed by your themes. Automatic shows what the folder gets without one, e.g. `Automatic · Famicom`. When it ends up at the console's own theme it reads `Original theme`, or `Random theme` with the Theme Randomizer on.
+
+On a SNES controller, **Y** sets the selected folder back to Automatic without opening the list (not while **Use X/Y as turbo A/B** is on in the Options Menu, since Y then acts as turbo B).
 
 A folder on **Automatic** uses its parent folder's theme, all the way up. A top-level folder on Automatic uses the theme applied for the whole console. A folder's own theme always wins over its parent's. The same theme can go on as many folders as you like: no copies or renaming needed.
 
@@ -45,7 +51,9 @@ Same idea as theme per folder, for the menu music.
 2. Go to **Themes → Settings**, turn on **Music Per Folder** and open **Assign Music to Folder**.
 3. Pick a track for each folder with **Left/Right** or **A**.
 
-Besides your tracks, the list has **Theme music** (the theme's own music), **Random music** (from the Audio Randomizer) and **Original music** (the console's stock music). A folder on **Automatic** keeps the normal behaviour: the theme's music, the Audio Randomizer or the original music.
+![Assign Music to Folder](https://raw.githubusercontent.com/wiki/DefKorns/om_theme-selector/images/08_assign_music.png)
+
+The list starts with **Automatic**, followed by your tracks. Like themes, a folder on Automatic uses the music assigned to a folder above it. With nothing assigned above it, it keeps the normal behaviour, shown next to it: `Theme music` (the theme's own music), `Random music` (the Audio Randomizer) or `Original music` (the console's stock music).
 
 Music assigned to a folder plays instead of the theme's own music. It works with or without Theme Per Folder.
 
@@ -73,11 +81,16 @@ Build a theme of your own from pieces of the themes you already have.
 | Demo: Character #2 (Luigi) | |
 | Demo: Background Near / Far | |
 | Demo: Pole | |
-| Colors | |
 
 1. Go to **Themes → DIY Theme**. It shows up once you have at least one theme installed.
+
+   ![DIY Theme categories](https://raw.githubusercontent.com/wiki/DefKorns/om_theme-selector/images/09_diy_theme.png)
+
 2. Open a category. The first time, *Loading assets...* can take a few minutes: it scans every installed theme for that piece.
 3. Every asset is listed under the name of the theme it comes from. Select one and press **A** (*Asset applied successfully!*).
+
+   ![Base UI assets](https://raw.githubusercontent.com/wiki/DefKorns/om_theme-selector/images/10_diy_category.png)
+
 4. Repeat for the other categories. Pick a new asset to replace one you don't like.
 5. **Preview custom theme** applies it so you can see the result.
 6. **Save custom theme** saves it as a new theme, `diy_theme` (then `diy_theme-1`, `diy_theme-2`...). It shows up in **Installed Themes** like any other.
@@ -109,7 +122,7 @@ The grid shows `<theme name>.png`, next to the theme folder, as the theme's prev
 You can add your own pieces to the DIY categories. This guide doesn't cover making the sprites themselves.
 
 1. With hakchi's FTP, go to `/etc/options_menu/themes/creator/sprites/assets/`.
-2. Open the folder for the category: `packed` (Base UI), `wall`, `wall_near`, `wall_far`, `mario`, `luigi`, `pole`, `colors`, or on a NES `packed_nes`, `smb`, `colors_nes`.
+2. Open the folder for the category: `packed` (Base UI), `wall`, `wall_near`, `wall_far`, `mario`, `luigi`, `pole`, or on a NES `packed_nes`, `smb`, `colors_nes`.
 3. Create a folder for your asset, without spaces in its name (e.g. `Fire_Bros`).
 4. Put your sprites in it, named exactly like the originals they replace (for Mario: `mario_run01.png`, `mario_jump01.png`, `mario_look.png`...).
 5. In **DIY Theme**, open that category and select **Refresh** to load your asset.

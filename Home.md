@@ -19,7 +19,7 @@ A graphical theme manager for the NES, SNES, Famicom and Super Famicom Classic c
 
 - **Installed themes grid** — browse your themes by their preview and apply one; the active theme is outlined
 - **Download themes** from an online catalog of 90+ themes, each credited to its author (needs the Wi-Fi mod)
-- **DIY theme** — mix the UI, background, demo characters, pole and colors of the themes you already have, preview it live, then save it as a theme of your own
+- **DIY theme** — mix the UI, background and demo sprites (or background color, on a NES) of the themes you already have, preview it live, then save it as a theme of your own
 - **Theme and music per folder** — give any folder (and Home) its own theme and its own menu music from one screen
 - **Theme randomizer** — a different theme every time you change folder
 - **Audio randomizer** on Home, optionally on every folder

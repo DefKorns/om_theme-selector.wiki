@@ -13,7 +13,9 @@ Open the Options Menu — hold **L+R** on a SNES/Super Famicom, or **B+Down** on
 
 ## Installed Themes
 
-The first screen shows every theme on your console as a grid of previews. The theme you're using is outlined.
+The first screen shows every theme on your console as a grid of previews. The theme you're using has a green outline; the selected one, a yellow one.
+
+![Installed Themes](https://raw.githubusercontent.com/wiki/DefKorns/om_theme-selector/images/02_installed_themes.png)
 
 Above the grid:
 
@@ -21,6 +23,7 @@ Above the grid:
 - **Download Themes** — the online catalog (see [Downloading themes](#downloading-themes))
 - **DIY Theme** — build a theme from pieces of the ones you have (see [Guides → DIY theme](Guides#diy-theme))
 - **Settings** — see [Settings](Settings)
+- **Clear List** — empties the grid without deleting any theme; **Refresh** builds it again. Handy if the grid gets out of sync with the themes folder.
 
 Select a theme and press **A** to apply it. The console shows *Applying Theme* and reboots with the new theme.
 
@@ -35,7 +38,13 @@ You need the [Wi-Fi mod](https://hakchi.net/hakchi/hmods/wpa-supplicant.hmod), a
 1. Open **Download Themes**.
 2. Select **Update Theme List**. The console downloads the current catalog for your console type.
 3. Every theme shows its preview, its size and, at the bottom of the preview, who made it.
+
+   ![Download Themes](https://raw.githubusercontent.com/wiki/DefKorns/om_theme-selector/images/03_download_themes.png)
+
 4. Select a theme and press **A**. A log shows the download and install; press **B** when it's done.
+
+   ![Download log](https://raw.githubusercontent.com/wiki/DefKorns/om_theme-selector/images/04_download_log.png)
+
 5. Go back to **Installed Themes**. The new theme is in the grid, ready to apply.
 
 **All SNES Themes** / **All NES Themes**, the first entry, downloads the whole catalog in one go. It's several hundred MB, so it only shows up when a USB/SD drive is connected.

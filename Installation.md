@@ -46,6 +46,8 @@ New versions show up in the hub automatically.
 
 Open the Options Menu — hold **L+R** on a SNES/Super Famicom, or **B+Down** on a NES/Famicom — and go to **Themes**. Continue with [Usage](Usage).
 
+![Themes in the Options Menu](https://raw.githubusercontent.com/wiki/DefKorns/om_theme-selector/images/01_options_menu.png)
+
 ## Upgrading from Theme Selector 2, Theme Randomizer or Advanced Music Hack
 
 Just install this version. It uninstalls those mods itself and keeps your themes, your music and your last applied theme.
