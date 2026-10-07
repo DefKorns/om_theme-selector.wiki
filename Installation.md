@@ -40,7 +40,7 @@ New versions show up in the hub automatically.
 
 3. Install **Options Menu** first, then **Options Menu - Theme Selector**, from **Modules → Install extra modules**:
 
-   ![om installation](https://i.imgur.com/fkiTKjf.png)
+   ![om installation](https://i.imgur.com/iRdRQ0u.png)
 
 ## First run
 
