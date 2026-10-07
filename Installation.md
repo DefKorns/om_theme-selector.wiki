@@ -1,40 +1,48 @@
-## Before you proceed, make sure you synced games at least once. This procedure is necessary for hakchi to create all the directories inside you console!!!
+# Installation
 
-### Pre-Requisites 
-In order to install this mod you'll need a couple of things.
+> **Sync your games with hakchi at least once before installing.** That's when hakchi creates the folders on your console that the mod relies on.
 
-**Download**
-* [Hakchi 3.5.0 >=](https://github.com/TeamShinkansen/hakchi2/releases/latest)
-* [Options Menu v1.3.4](https://github.com/CompCom/OptionsMenu/releases/latest)
-* [Hakchi Wi-Fi mod (WPA Supplicant)](https://hakchi.net/hakchi/hmods/wpa-supplicant.hmod)
+## What you need
 
-**Activate these to options on Hakchi Settings (IMPORTANT!!)**
-* Separate games storage
-* Separate games for multiboot
+- [Hakchi2 CE](https://github.com/TeamShinkansen/hakchi2/releases/latest)
+- [My Options Menu fork](https://github.com/DefKorns/OptionsMenu/releases) — the menu this mod plugs into. CompCom's original Options Menu 1.3.4 is **not** compatible.
+- [Hakchi Wi-Fi mod (WPA Supplicant)](https://hakchi.net/hakchi/hmods/wpa-supplicant.hmod) and a USB Wi-Fi adapter — only if you want to download themes from the console
+- A USB/SD drive (USB host) is recommended. Themes are often 5–30 MB each and the console's internal memory (NAND) fills up quickly.
+
+In hakchi's settings, turn on **Separate games storage** and **Separate games for multiboot**:
 
 ![Hakchi settings](https://i.imgur.com/Nsefv8f.png)
 
-### Installation
-**1. Download the latest version of Options Menu:**
+## Option 1: from my Mod Hub (recommended)
 
-![Download options menu](https://i.imgur.com/Nt1pYsf.png)
+1. In hakchi, open **Manage repositories** and add:
+   ```
+   https://defkorns.github.io/hakchi-repo/
+   ```
+2. Install **Options Menu** from the hub.
+3. Install **Options Menu - Theme Selector** from the hub.
+4. *(Optional)* Install the Wi-Fi mod.
 
-**2. Here we have two options:**
+New versions show up in the hub automatically.
 
-   **2.1. Place it on your `hackchice/user_mods/` folder:**
+## Option 2: by hand
 
-![user_mods](https://i.imgur.com/CJp9H1I.png)
+1. Download the latest `.hmod` files:
+   - Options Menu: [github.com/DefKorns/OptionsMenu/releases](https://github.com/DefKorns/OptionsMenu/releases)
+   - Theme Selector: [github.com/DefKorns/om_theme-selector/releases](https://github.com/DefKorns/om_theme-selector/releases) (`om_theme-selector.hmod`)
+2. Either copy them to hakchi's `user_mods` folder:
 
-   **2.2. Drag and drop the hmod into hakchi to install**
+   ![user_mods](https://i.imgur.com/CJp9H1I.png)
 
-**3. Install options menu with Hakchi as you normally would:**
+   or drag and drop them onto the hakchi window.
+3. Install **Options Menu** first, then **Options Menu - Theme Selector**, from **Modules → Install extra modules**:
 
-![om installation](https://i.imgur.com/fkiTKjf.png)
+   ![om installation](https://i.imgur.com/fkiTKjf.png)
 
-**4. (_optional but highly recommended_) Install Hakchi Wi-Fi mod (WPA Supplicant) from your KMFD's Mod Hub**
+## First run
 
-![wifi installation](https://i.imgur.com/tJfREVX.png)
+Open the Options Menu — hold **L+R** on a SNES/Super Famicom, or **B+Down** on a NES/Famicom — and go to **Themes**. Continue with [Usage](Usage).
 
-**5. Download and Install _Options Menu - Theme Selector_ from github** (steps 2 and 3)
+## Upgrading from Theme Selector 2, Theme Randomizer or Advanced Music Hack
 
-Now you're ready to start 
+Just install this version. It uninstalls those mods itself and keeps your themes, your music and your last applied theme.

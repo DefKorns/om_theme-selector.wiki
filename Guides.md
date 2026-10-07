@@ -1,201 +1,115 @@
-A collection of technical and non technical, tutorials and reference guides with examples for Theme Selector.
+# Guides
 
-## Theme per Folder
+- [Theme per folder](#theme-per-folder)
+- [Music per folder](#music-per-folder)
+- [Audio randomizer](#audio-randomizer)
+- [DIY theme](#diy-theme)
+- [Theme previews](#theme-previews)
+- [Custom DIY assets](#custom-diy-assets)
 
-If you are like me and have tons of games organized with tons of system folders... Wouldn't be nice if you could have a theme associated with each system? Now you can, just create your own theme and add it to the HMOD or directly to your USB/SD theme folder.
+## Theme per folder
 
-**On this version the theme is applied to all it's subfolders!**
+If your games are organized into folders (one per system, per series...), each folder can have its own theme.
 
-### How To
-Lets take my folder structure as an example
+1. Go to **Themes → Settings** and turn on **Theme Per Folder**.
+2. Open **Assign Theme to Folder**, right below it.
+3. Your folders are listed as a tree, with **Home** first. On a folder:
+   - press **Left/Right** to cycle through your themes, or
+   - press **A** to pick one from a list.
+4. Leave the screen. The themes are applied the next time you enter each folder.
 
-![Folder Structure](https://i.imgur.com/sDDU7Xi.png)
+The preview on the right shows the theme the folder will use and where it comes from:
 
-Now let's assume I want to add a specific theme to the `Nintendo Entertainment System` folder. 
+| Tag | Meaning |
+| --- | --- |
+| **ASSIGNED** | Chosen for this folder |
+| **INHERITED** | Comes from a parent folder |
+| **GLOBAL** | The theme applied for the whole console |
+| **BY NAME** | A theme named after this folder (see below) |
 
-what I have to do is simply rename the desired theme folder to `nintendo_entertainment_system` (lower `snake_case` aka no capital letters and all spaces are underscores)
-![specific theme](https://i.imgur.com/7JP80EM.png)
+Besides your themes, the list has **Random theme** (a different theme each time you enter the folder) and **Original theme** (the console's stock look), and starts with **Automatic**, which clears the folder's assignment.
 
-Valid naming schemes
-```
-this_is_snake_case
-ThisIsCamelCase
-this-is-kebab-case
-```
+A folder on **Automatic** uses its parent folder's theme, all the way up. A top-level folder on Automatic uses the theme applied for the whole console. A folder's own theme always wins over its parent's. The same theme can go on as many folders as you like: no copies or renaming needed.
 
-### On your previous mod we where able to set a theme to the main menu
-This is still a feature on this version. Simply add/rename a theme as before but name it `default` in order to make it you home menu theme.
+### Themes named after a folder
 
-![default theme](https://i.imgur.com/aqa0TDx.png)
+The Theme Selector 2 way still works for folders without an assignment: name a theme folder after the game folder, in lower snake_case. For example, game folder `Nintendo - Nintendo Entertainment System` → theme folder `nintendo_-_nintendo_entertainment_system`.
 
-### Can I use `audio randomizer` with a Default theme?
-Sure, just make sure your `default` theme don't contain any audio files
+A theme named `default` is used on Home.
 
-## Audio Randomizer
+## Music per folder
 
-**Keep in mind that this mod was designed for USB-HOST, as the themes may include audio files and they may get over 10mb. Using in on NAND may cause issues with your system**
+Same idea as theme per folder, for the menu music.
 
-### What we have to do in order to have random audio on my mini? 
+1. Put your music in a `music_menu` folder (see [Audio randomizer](#audio-randomizer) for the format).
+2. Go to **Themes → Settings**, turn on **Music Per Folder** and open **Assign Music to Folder**.
+3. Pick a track for each folder with **Left/Right** or **A**.
 
-Simply create a `music_menu` folder inside `/media/hakchi` and place your wav files inside.
+Besides your tracks, the list has **Theme music** (the theme's own music), **Random music** (from the Audio Randomizer) and **Original music** (the console's stock music). A folder on **Automatic** keeps the normal behaviour: the theme's music, the Audio Randomizer or the original music.
 
-Music files should be in **PCM** format, the naming of the music can be whatever you want as long it **it doesn't have any spaces** and the extension is `.wav`.
+Music assigned to a folder plays instead of the theme's own music. It works with or without Theme Per Folder.
 
-Valid naming schemes
-```
-this_is_snake_case
-ThisIsCamelCase
-this-is-kebab-case
-```
+## Audio randomizer
 
-> **Note:** If you want to use this with NAND instead of USB, just use FTP to `/var/lib/hakchi/rootfs/usr/share/music_menu`
+1. Create a `music_menu` folder:
+   - USB/SD: `/media/hakchi/music_menu`
+   - NAND: `/var/lib/hakchi/rootfs/usr/share/music_menu` (over hakchi's FTP)
+2. Copy your music there as `.wav` files: PCM, and file names without spaces (e.g. `super_mario_world_remix.wav`).
+3. Go to **Themes → Settings** and turn on **Audio Randomizer: Home**, and optionally **All Folders**.
 
-## DiY Theme
+With a USB/SD drive, its `music_menu` is used if it has any `.wav` file; otherwise the NAND one.
 
-This is a new feature for Theme Selector 2.0 which scans your entire theme library for resources and use them to build your own theme.
-DiY Theme a few options depending on the system you have, SNESCE (7 options) and NESCE (3 options).
+> Menu music takes a lot of space (a 3-minute track is about 30 MB). Keep it on a USB/SD drive.
 
-### Super Nintendo Classic Edition
-* Base UI
-* Background
-* Demo: Character #1 - Mario
-* Demo: Character #2 - Luigi
-* Demo: Pole
+## DIY theme
 
-### Nintendo/Famicom Classic Edition
-* Base UI
-* Demo: Characters
-* Background Color
+Build a theme of your own from pieces of the themes you already have.
 
-## How-To
-When you first enter each option, you'll see a `LOADING ASSETS...` message, keep in mind that this may take a while (2-3 minutes) depending on the number of themes you have.
+| SNES / Super Famicom | NES / Famicom |
+| --- | --- |
+| Base UI | Base UI |
+| Background | Demo: Characters |
+| Demo: Character #1 (Mario) | Background Color |
+| Demo: Character #2 (Luigi) | |
+| Demo: Background Near / Far | |
+| Demo: Pole | |
+| Colors | |
 
-You can also add custom assets.
+1. Go to **Themes → DIY Theme**. It shows up once you have at least one theme installed.
+2. Open a category. The first time, *Loading assets...* can take a few minutes: it scans every installed theme for that piece.
+3. Every asset is listed under the name of the theme it comes from. Select one and press **A** (*Asset applied successfully!*).
+4. Repeat for the other categories. Pick a new asset to replace one you don't like.
+5. **Preview custom theme** applies it so you can see the result.
+6. **Save custom theme** saves it as a new theme, `diy_theme` (then `diy_theme-1`, `diy_theme-2`...). It shows up in **Installed Themes** like any other.
 
-> Note: The assets will keep the name of it's theme. For example the UI `Coregrafx mini Theme` will be listed as `Coregrafx mini Theme`.
+**Clean custom theme** discards the theme you're building without saving it.
 
-There isn't much to say about this, it's very straight forward.
+## Theme previews
 
-### 1. Select `DiY Theme` and enter one of it's submenus.
-![diy theme](https://i.imgur.com/0eooVpR.png)
+The grid shows `<theme name>.png`, next to the theme folder, as the theme's preview. Downloaded themes come with one. For your own themes, make one:
 
-### 2. Select the asset you want.
-![list assets](https://i.imgur.com/I58yZxs.png)
+1. Apply the theme.
+2. Connect the console to your PC **with the USB cable**. Taking a screenshot over Wi-Fi can freeze the console and hakchi.
+3. In hakchi, choose **Tools → Take Screenshot** (or press **F8**):
 
-### 3. Press A to select it and you'll see this screen.
-![apply asset](https://i.imgur.com/gyQsE6p.png)
+   ![take SS](https://i.imgur.com/4sk8Dql.png)
 
-### 4. Repeat steps 2 & 3 for all the assets you want (only one per option).
-![background](https://i.imgur.com/s5rSsSp.png)
+4. Right-click the screenshot and choose **Save image to file**:
 
-### 5. Preview the final result of your custom theme.
-![preview diy theme](https://i.imgur.com/LPIaCFf.png)
+   ![save to file](https://i.imgur.com/sEsJzL2.png)
 
-### 6. What a ugly combination! Just select a new asset to replace the one you dislike.
-![ugly theme](https://i.imgur.com/jJ8PI04.png)
-
-### 7. Everything ok? Save it.
-![save theme](https://i.imgur.com/LBiCko2.png)
-
-### 8. Go back to the main `Theme Selector` screen and press `Refresh`.
-![refresh](https://i.imgur.com/eeNntTT.png)
-
-### 9. Your new theme should listed as `Diy Theme` or `Diy Theme-**`.
-![diytheme-1](https://i.imgur.com/z5xmyKT.png)
-
-### 10. Enjoy your newly created theme.
-![final diy theme](https://i.imgur.com/61suma8.png)
-
-## Create Theme Preview
-
-So you created your own theme or even downloaded one and on the theme list it only displays the default image or `Diy Theme`. That's because Theme Selector didn't found any artwork for your theme and it's loading default images instead.
-
-To start you have 2 options: Use hakchi to capture a screen grab or create your own artwork.
-
-> **Note:** Theme Selector is configured to accept only **PNG** files and the max size is **569x320**
-
-## Creating preview images for your themes Hakchi
-
-**1. Load the desired theme using Theme Selector.**
-
-**2. Connect the your mini directly to your PC.**
-
-> **Note:** Even if you use Wi-Fi, for this step your mini should be connected directly to your computer, using the USB cable.
-If connected over Wi-Fi, sometimes there's an issue with hakchi and the screenshot tool, that will freeze the console and hakchi too.
-
-**3. Open Hakchi.**
-
-![hakchi](https://i.imgur.com/NYxUVsJ.png)
-
-**4. Navigate to `Tools > Take Screenshot` or  Press `F8`.**
-
-![take SS](https://i.imgur.com/4sk8Dql.png)
-
-**5. A new window will popup.**
-
-![screenshot window](https://i.imgur.com/Kku5lax.png)
-
-**6. Right click on it and select `Save image to file`.**
-
-![save to file](https://i.imgur.com/sEsJzL2.png)
-
-**7. Now you should resize the image to `569x320` using your preferred image editor.**
-
-**8. At this point rename your resized image to the same name as your theme.**
-
-![rename image](https://i.imgur.com/8KI76hY.png)
-
-**9. FTP to your mini using Hakchi**
-
-![ftp](https://i.imgur.com/U9ZQzs8.png)
-
-**10. Copy the image to the same directory as your themes.**
-
-**NAND:** `/usr/share/themes/your-system`
-
-![themes nand](https://i.imgur.com/0ygfqYA.png)
-
-**USB/SD:** `/media/hakchi/themes/your-system`
-
-![themes usb](https://i.imgur.com/mIP25Ey.png)
-
-> **Note:** `your-system` should match your mini eg: `nes`, `snes` or `shonen`
-
-And that's it!
-
-## Add Custom Assets
-
-To create DiY Themes you can also add your custom assets to Theme Selector and select them to create your own themes.
-
-> **Note:** For this tutorial I won't be covering asset creation, assuming you already know how to do so. Also I'll be using a SNES as example.
-
-### 1. Create your own assets.
-
-### 2. Add assets to Theme Selector
-**1. Using Hakchi FTP into `/etc/options menu/themes/creator/sprites/assets`.**
-
-![ftp](https://i.imgur.com/U9ZQzs8.png)
-
-**2. Open the folder for your desired asset (in my case i'll be using Mario).**
-
-![Mario asset](https://i.imgur.com/TDws9DK.png)
-
-**3. Create a folder for your asset.**
-> **Note:** Keep in mind that the folder should not contain any spaces.
-
-![create asset folder](https://i.imgur.com/by52vWX.png)
-
-**4. Add your sprites to the folder you just created.**
-
-![add sprites](https://i.imgur.com/XwKj6Tx.png)
-
-**5. Open theme selector > DIY Theme.**
-
-![diy theme](https://i.imgur.com/SxqtXu3.png)
-
-**6. Select `Refresh Assets` to load your new sprites.**
-
-![refresh assets](https://i.imgur.com/0eooVpR.png)
-
-Now just open the category of the asset you just created and use your custom sprite on your diy theme.
-
+5. Resize it to **569×320** and save it as PNG, with the same name as the theme folder. For example, the preview of `my_theme/` is `my_theme.png`.
+6. Copy it next to the theme folder, with hakchi's FTP or on your USB/SD drive:
+   - USB/SD: `/media/hakchi/themes/<console>`
+   - NAND: `/var/lib/hakchi/rootfs/usr/share/themes/<console>`
+7. In **Themes**, select **Refresh**.
+
+## Custom DIY assets
+
+You can add your own pieces to the DIY categories. This guide doesn't cover making the sprites themselves.
+
+1. With hakchi's FTP, go to `/etc/options_menu/themes/creator/sprites/assets/`.
+2. Open the folder for the category: `packed` (Base UI), `wall`, `wall_near`, `wall_far`, `mario`, `luigi`, `pole`, `colors`, or on a NES `packed_nes`, `smb`, `colors_nes`.
+3. Create a folder for your asset, without spaces in its name (e.g. `Fire_Bros`).
+4. Put your sprites in it, named exactly like the originals they replace (for Mario: `mario_run01.png`, `mario_jump01.png`, `mario_look.png`...).
+5. In **DIY Theme**, open that category and select **Refresh** to load your asset.

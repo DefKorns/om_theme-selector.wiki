@@ -1,78 +1,67 @@
-Here you will find detailed instructions on how to get themes to use with Theme Selector. Due to extensive size the mod may obtain, I'll always recommend the usage of an Wi-Fi adapter and USB/SD host.
+# Usage
 
-## Online
+Open the Options Menu — hold **L+R** on a SNES/Super Famicom, or **B+Down** on a NES/Famicom — and go to **Themes**.
 
-**Keep in mind to use the online features of this mod, you'll need to have [Hakchi Wi-Fi mod (WPA Supplicant)](https://hakchi.net/hakchi/hmods/wpa-supplicant.hmod) installed.**
- 
-**1.** Press `L+R` (`DOWN+B` NESCEC ) to open Option Menu and navigate to `Themes`.
+## Controls
 
-![om_selector](https://i.imgur.com/XUXGCCO.png)
+| Button | Action |
+| --- | --- |
+| D-pad | Move around the grid |
+| A | Apply the selected theme, or open the selected entry |
+| B | Back |
+| B (hold ~1 second) | Delete the selected theme — confirm with A |
 
-**2.**  Now you should see a `Downloads` menu
+## Installed Themes
 
-![downloads](https://i.imgur.com/wDgT9o9.png)
+The first screen shows every theme on your console as a grid of previews. The theme you're using is outlined.
 
-**3.** Enter it and select `Update Theme List` to download the available theme list
+Above the grid:
 
-![update theme list](https://i.imgur.com/3baWONY.png)
+- **Refresh** — rescans the themes folder. Use it after copying themes by hand (see [Adding themes by hand](#adding-themes-by-hand)).
+- **Download Themes** — the online catalog (see [Downloading themes](#downloading-themes))
+- **DIY Theme** — build a theme from pieces of the ones you have (see [Guides → DIY theme](Guides#diy-theme))
+- **Settings** — see [Settings](Settings)
 
-**4.** Select the theme you want to download (you have a bundle with all of them but keep in mint that is over 400Mb, **not** suitable for NAND)
+Select a theme and press **A** to apply it. The console shows *Applying Theme* and reboots with the new theme.
 
-![download theme](https://i.imgur.com/SMwflpw.png)
+To delete a theme, select it and **hold B** for about a second, then confirm with **A**. This deletes the theme folder and its preview.
 
-**5.** You'll see a console output with the log of the process
+> The theme that ships for your console's own region is hidden from the list, since it's what the console uses without any theme applied. The other regions' stock themes are listed so you can switch to them.
 
-![download CT](https://i.imgur.com/LpcJqIt.png)
+## Downloading themes
 
-It will ask you to `press B` when the process finishes
+You need the [Wi-Fi mod](https://hakchi.net/hakchi/hmods/wpa-supplicant.hmod), a USB Wi-Fi adapter and a working network connection.
 
-![B to back](https://i.imgur.com/LBN44Fy.png)
+1. Open **Download Themes**.
+2. Select **Update Theme List**. The console downloads the current catalog for your console type.
+3. Every theme shows its preview, its size and, at the bottom of the preview, who made it.
+4. Select a theme and press **A**. A log shows the download and install; press **B** when it's done.
+5. Go back to **Installed Themes**. The new theme is in the grid, ready to apply.
 
-**6.** Now return to the theme menu by selecting `back`
+**All SNES Themes** / **All NES Themes**, the first entry, downloads the whole catalog in one go. It's several hundred MB, so only use it with a USB/SD drive.
 
-![return to main](https://i.imgur.com/VIfSlZg.png)
+**Clear List** removes the downloaded catalog from the console. It doesn't touch your installed themes.
 
-**7.** At this point you should see all your downloaded themes 
+If there isn't enough free space, the download stops with *Not enough free space* instead of filling the console's memory. If some themes in a bulk download fail, they're listed at the end so you can retry them one by one.
 
-![themes in folder](https://i.imgur.com/CVAC0V2.png)
+## Adding themes by hand
 
-**8.** After you select your theme, the console will reboot and activate a settings option, so you can activate theme randomizer, audio randomizer and uninstall
+Without Wi-Fi, copy themes over with hakchi's FTP or straight onto your USB/SD drive:
 
-![settings](https://i.imgur.com/yelzOGb.png)
+| | Themes folder |
+| --- | --- |
+| USB/SD | `/media/hakchi/themes/<console>` |
+| NAND | `/var/lib/hakchi/rootfs/usr/share/themes/<console>` |
 
-## Offline
-**If you don't have Wi-Fi adapter on your mini, this sections covers how to install custom themes on mini using a PC and FTP connection or USB drive**
+`<console>` is `nes`, `snes` or `shonen`.
 
-**1.** Press `L+R` (`DOWN+B` NESCEC ) to open Option Menu and navigate to `Themes`
+You can copy either:
 
-![om_selector](https://i.imgur.com/XUXGCCO.png)
+- a **theme folder** (the one that contains `resources/`), or
+- a **theme package** as published in the catalog, named `SNES.<name>.tar.gz`, `NES.<name>.tar.gz` or `SHONEN.<name>.tar.gz`. It's unpacked automatically. The prefix must match your console: themes are not compatible across consoles.
 
-**2.**  Once on theme menu you should press `Refresh` and select your theme
+Then open **Themes** and select **Refresh**.
 
-![first usage](https://i.imgur.com/vwOSAbs.png)
+To give the theme a preview in the grid, put a PNG with the same name as the theme folder next to it, e.g. `my_theme/` and `my_theme.png` (569×320). Without one, the grid shows a placeholder. See [Guides → Theme previews](Guides#theme-previews).
 
-If you don't have, already any themes on your NAND or USB, it should only show 2 themes. at this point if you select a theme it will be your default theme for the entire system.
-
-> **Note:** Theme Selector will remove the theme matching your region, keeping only the other two original themes, in my case removed the european theme, since i have an european console.
-
-![themes in folder](https://i.imgur.com/vyTYWSs.png)
-
-**3.** After you select your theme, the console will reboot and activate a settings option, so you can activate theme randomizer, audio randomizer and uninstall
-
-![settings](https://i.imgur.com/qcO1Cz4.png)
-### Adding extra themes
-**4.** Download the themes from ModMyClassic [repository](https://classicmodscloud.com/Hakchi_Themes/themes/).
-![ModMyClassic](https://i.imgur.com/qmOkMat.png)
-_please notice that themes are identified with a system prefix (NES for NESCE, SNES for SNESCE and SHONEN for Famicom Anniversary)_
-
-**5.** Place the `*.tar.gz` files inside your themes directory
-
-**USB/SD:** `/media/hakchi/themes/your-system`
-
-**NAND:** `/var/lib/hakchi/rootfs/usr/share/themes/your-system`
-
-> **Note:** where `your-system` means `nes`, `snes`, `shonen`
-
-![offline usb](https://i.imgur.com/icAuKN5.png)
-
-**6.** Redo steps 1 to 3
+> When you connect a USB/SD drive, themes that were on the console's internal memory are moved to the drive (*Moving Themes to USB/SD*).

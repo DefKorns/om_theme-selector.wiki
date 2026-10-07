@@ -1,39 +1,49 @@
-On this menu you will activate/deactivate Theme Selector's options.
+# Settings
+
+Open **Themes → Settings**. The Settings entry shows up once you've applied a theme at least once.
+
+Each option is a switch: select it and press **A** to turn it on or off. Changes apply the next time the console changes folder or reboots.
 
 ## Theme Per Folder
-![settings](https://i.imgur.com/Ot3QoiN.png)
 
-This option `enable/disable` the option that allows you to have one theme for each folder on your UI.  Keep in mind that `[X]` means the option is selected.
-> **Note:** Instructions on how to do so, please refer to the [Theme Per Folder](https://github.com/DefKorns/om_theme-selector/wiki/Theme-per-folder) section of the wiki. 
+Lets each folder (and Home) have its own theme. Turning it on shows **Assign Theme to Folder** right below it, where you choose which theme goes on which folder.
+
+How it works: [Guides → Theme per folder](Guides#theme-per-folder).
+
+## Music Per Folder
+
+Lets each folder (and Home) have its own menu music, chosen from the `.wav` files in your `music_menu` folder. Turning it on shows **Assign Music to Folder**. It only shows up when `music_menu` has `.wav` files, and works with or without Theme Per Folder.
+
+How it works: [Guides → Music per folder](Guides#music-per-folder).
 
 ## Theme Randomizer
-![theme randomizer](https://i.imgur.com/JopKNPA.png)
 
-This option allows you to apply a random theme on folder change or every time you boot up.
+Applies a random theme from your installed themes every time you change folder, avoiding the one you just had.
 
-> **Note:** This options **isn't** compatible with all available themes due to their complexity.
+Folders with a theme assigned through **Theme Per Folder**, and a theme named `default` on Home, keep their own theme.
 
 ## Audio Randomizer: Home
-![Audio randomizer](https://i.imgur.com/eahpRcS.png)
 
-This option activates a modified version of `advanced_music_hack.hmod` (by [Bslenul](https://github.com/bslenul), [DanTheMan827](https://github.com/DanTheMan827), [Swingflip](https://github.com/swingflip), [ThanosRD](https://github.com/ThanosRD)), that will only work on Home menu.
+Plays a random track from your `music_menu` folder on the Home menu instead of the theme's own music. Music assigned to Home through **Music Per Folder** takes priority. Based on Advanced Music Hack by [BsLeNuL](https://github.com/bslenul), [DanTheMan827](https://github.com/DanTheMan827), [Swingflip](https://github.com/swingflip) and ThanosRD.
 
-> **Note:** Instructions on how to do so, please refer to the [Audio Randomizer](https://github.com/DefKorns/om_theme-selector/wiki/Audio-Randomizer) section of the wiki. 
+Setting up the music: [Guides → Audio randomizer](Guides#audio-randomizer).
 
-## Audio Randomizer: All Folders
-> **Note:** This only works with themes without any audio files.
-![Audio randomizer](https://i.imgur.com/vP6iHDq.png)
+## All Folders (Only Themes Without ANY Audio Files)
 
-Same as above, this option activates the ability to add custom audio to your themes, but this time allows you to have a random audio track for each folder on your UI.
+Extends the Audio Randomizer to every folder. Turning it on also turns on **Audio Randomizer: Home**.
 
-> **Note:** Instructions on how to do so, please refer to the [Audio Randomizer](https://github.com/DefKorns/om_theme-selector/wiki/Audio-Randomizer) section of the wiki. 
+As the name says, it only plays on themes that don't bring their own audio. A theme with its own music keeps it.
 
-### Reset Settings
-![reset settings](https://i.imgur.com/H5QJESq.png)
+> Both audio randomizer options are unavailable while the active theme is one that adds files the stock menu doesn't have. Those themes are mounted differently and can't take a replacement track.
 
-"Reset Settings" will reset Theme Selector's user-chosen settings, back to the stock settings, in case you messed up anything or get lost in the settings.
+## Clean Up
 
-It will remove the scripts from `/etc/preinit.d/` restoring your system's default theme and rebooting afterwards.
+Deletes what your console type can't use: the themes folders and DIY theme assets for the other console types. For example, on a SNES it removes the Famicom Shonen Jump themes folder; on a NES it removes the SNES and Shonen ones and the SNES-only DIY assets.
 
-> **Note:** This option will **not** delete downloaded themes nor uninstall the mod. To do so use `Hakchi CE > Modules > Uninstall extra modules`
+It only shows up when there's something to clean.
 
+## Reset Settings
+
+Puts the console back to its original theme and font, and reboots. Theme Selector stops applying anything — so none of the options above have any effect — until you apply a theme again.
+
+Use it if a theme or a combination of settings leaves the menu broken. Your themes, your music and the mod itself stay. To uninstall the mod, use hakchi: **Modules → Uninstall extra modules**.

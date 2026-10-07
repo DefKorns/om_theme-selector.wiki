@@ -1,64 +1,57 @@
-### Can I use it with NAND
-Well, yes. But this mod was designed for USB/SD-HOST, as the themes may include audio files and they may get over 10Mb.
+# FAQ
 
-### Set theme per folder, what is that?
-If you are like me and have tons of games organized with tons of system folders... Wouldn't be nice if you could have a theme associated with each system? Now you can, just create your own theme and add it to the HMOD or directly to your USB/SD theme folder.
-On this version all subfolders, will keep the parent theme.
+### Can I use it without a USB/SD drive?
 
-### Ok and how will the system load the theme?
-Just give it the same name as your folder (lower snake_case). Eg: game folder: `Nintendo - Nintendo Entertainment System` theme folder: `nintendo_-_nintendo_entertainment_system`.
+Yes, everything works on the console's internal memory (NAND). It's just small: themes are often 5–30 MB each and menu music about 10 MB a minute, so a USB/SD drive is strongly recommended. Downloads stop with *Not enough free space* instead of filling the NAND.
 
-### What if I want a specific theme on my main menu?
-Add a theme as before but name it `default` in order to make it you home menu theme. 
-That simple.
+### Do I need Wi-Fi?
 
-### I own a Famicom/Shonen/Super Famicom, can I install this?
-The mod is compatible with all Nintendo Classic consoles including all regions.
+Only to download themes from the console. Without it, copy themes by hand: [Usage → Adding themes by hand](Usage#adding-themes-by-hand).
 
-### What do you mean with "Create a theme based your existent theme resources"?
-Exactly that! If you have several themes on your console/usb, why not take advantage of their resources and create your own DIY theme? 
-Simply select from the listed previews and create your own DIY theme.
+### Does it work with CompCom's Options Menu?
 
-### Are themes from NES compatible with SNES?
-No, themes aren't compatible across consoles every system has a different file structure, making  them incompatible. 
-So if you're downloading from the website instead of the Download section of the mod you need to pay attention to the file prefix (`NES`, `SNES`, `SHONEN`).
+No. Theme Selector 3 runs on [my Options Menu fork](https://github.com/DefKorns/OptionsMenu/releases), which replaces CompCom's Options Menu 1.3.4.
 
-### I've downloaded themes from the website and I'm getting a C8 error.
-All themes where individually packed and tested by me. And they won't be released if they don't work. If you're getting a C8 error please refer to ["Are themes from NES compatible with SNES?"](https://github.com/DefKorns/om_theme-selector/wiki/FAQ#are-themes-from-nes-compatible-with-snes).
+### I own a Famicom / Famicom Shonen Jump / Super Famicom. Can I use it?
 
-### I have a high loading time when using the Theme Randomizer.
-Theme Selector was tested intensively for a few months, and the normal loading time is ~3seconds. Although there where cases that the loading exceeded 7 seconds. 
+Yes. It works on every Nintendo Classic console, in every region.
 
-The only way I can diagnose what is going on is if you send me a  module report from Hakchi.
+### Are NES themes compatible with SNES?
 
-**1.** Go to your Hakchi CE > Modules > Generate modules report
+No. Every console type has a different menu, so themes only work on the console they were made for. The download catalog only shows themes for your console. If you copy theme packages by hand, check the prefix: `NES.`, `SNES.` or `SHONEN.`.
 
-![module report](https://i.imgur.com/XU56qXC.png)
+### How do I give a folder its own theme?
 
-**2.** Open a [issue](https://github.com/DefKorns/om_theme-selector/issues)
+Turn on **Theme Per Folder** in Settings and use **Assign Theme to Folder**: [Guides → Theme per folder](Guides#theme-per-folder).
 
-**3.** Add your comment and attach the module report
+### How do I set a theme only on the Home menu?
 
-![attach report](https://i.imgur.com/miZLy39.png)
+With **Theme Per Folder** on, open **Assign Theme to Folder** and set a theme on **Home**, the first entry. Naming a theme `default` also still works.
 
-### I press and **HOLD** `L+R` (`DOWN + B` on NESCE) and nothing happens.
+### A theme I downloaded shows a placeholder instead of its preview
 
-This is a known issue with [CompCom's Options Menu](https://github.com/CompCom/OptionsMenu) and the latest [Hakchi2 CE](https://github.com/TeamShinkansen/Hakchi2-CE/releases). For some reason the init script form the mod isn't loaded.
+Select **Refresh** in **Themes**. If it's a theme you added by hand, it needs a `<theme name>.png` next to it: [Guides → Theme previews](Guides#theme-previews).
 
-First of all check if [CompCom's Options Menu](https://github.com/CompCom/OptionsMenu) is installed. 
+### The Audio Randomizer options are missing from Settings
 
-![install extra modules](https://i.imgur.com/ZHbWsmg.png)
+They're unavailable while the active theme is one that adds files the stock menu doesn't have, since it can't take a replacement track. Apply a different theme. **All Folders** also only plays on themes without any audio of their own.
 
-![installed module](https://i.imgur.com/Hbfe141.png)
+### Music Per Folder doesn't show up in Settings
 
-*When a module is installed it will be with gray text*
+It only shows up when your `music_menu` folder has `.wav` files: [Guides → Audio randomizer](Guides#audio-randomizer).
 
-If so, proceed to open telnet
+### The menu looks broken after applying a theme
 
-![telnet](https://i.imgur.com/RIyicy9.png)
+Open **Themes → Settings → Reset Settings**. It puts the console back to its original theme and reboots, without deleting your themes. Then please report the theme (see below).
 
-And add the following command
-`/etc/init.d/S8103OptionsMenu restart` press **ENTER**
+### The Options Menu doesn't open
 
-Now you should be able to open [CompCom's Options Menu](https://github.com/CompCom/OptionsMenu)
+The default is to hold **L+R** on a SNES/Super Famicom and **B+Down** on a NES/Famicom for about a second. Check in hakchi that **Options Menu** is installed (**Modules → Uninstall extra modules** lists installed mods).
 
+### How do I report a problem?
+
+1. In hakchi, choose **Modules → Generate modules report**:
+
+   ![module report](https://i.imgur.com/XU56qXC.png)
+
+2. Open an [issue](https://github.com/DefKorns/om_theme-selector/issues), describe what happened, and attach the report.

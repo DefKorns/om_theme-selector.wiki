@@ -1,98 +1,42 @@
-## Table of Contents
+# Options Menu - Theme Selector
 
-<ul>
-    <li><a href="https://github.com/DefKorns/om_theme-selector/wiki">Home</a>
-        <ul>
-            <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Installation">Installation</a></li>
-            <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Usage">Usage</a>
-                <ul>
-                    <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Usage#online">Online</a></li>
-                    <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Usage#offline">Offline</a></li>
-                    <ul>
-                        <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Usage#adding-extra-themes">Adding extra themes</a></li>
-                    </ul>
-                </ul>
-            </li>
-            <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Settings">Settings</a></li>
-            <ul>
-                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Settings#theme-per-folder">Theme per Folder</a></li>
-                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Settings#theme-randomizer">Theme Randomizer</a></li>
-                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Settings#audio-randomizer-home">Audio Randomizer: Home</a></li>
-                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Settings#audio-randomizer-all-folders">Audio Randomizer: All Folders</a></li>
-                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Settings#uninstall-scripts">Reset Settings</a></li>
-            </ul>
-            <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Guides">Guides</a></li>
-            <ul>
-                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Guides#theme-per-folder">Theme per Folder</a></li>
-                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Guides#audio-randomizer">Audio Randomizer</a></li>
-                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Guides#diy-theme">DiY Theme</a></li>
-                <ul>
-                    <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Guides#how-to-1">How-To</a></li>
-                </ul>
-                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Guides#create-theme-preview">Create Theme Preview</a></li>
-                <ul>
-                    <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Guides#creating-preview-images-for-your-themes-hakchi">Creating preview images for your themes Hakchi</a></li>
-                </ul>
-                <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/Guides#add-custom-assets">Add Custom Assets to DiY</a></li>
-            </ul>
-            <li><a href="https://github.com/DefKorns/om_theme-selector/wiki/FAQ">FAQ</a></li>
-        </ul>
-    </li>
-</ul>
+A graphical theme manager for the NES, SNES, Famicom and Super Famicom Classic consoles. Pick a theme from a preview grid, download more from an online catalog, build your own from pieces of the themes you already have, and give each folder its own theme and music — all from the console itself.
 
-## Options Menu - Theme Selector - Read Me
-**This modification is only for use with [CompCom's](https://github.com/CompCom) [Options Menu](https://github.com/CompCom/OptionsMenu/releases/latest).**
-### HMOD NOT COMPATIBLE WITH EXTERNAL UI.<br/>PREVIOUS VERSIONS OF THEME RANDOMIZER AND ADVANCED MUSIC HACK WILL BE UNINSTALLED.
+**It runs on [my Options Menu fork](https://github.com/DefKorns/OptionsMenu/releases) and is not compatible with any other UI.** Installing it uninstalls Theme Randomizer and Advanced Music Hack, which it replaces.
 
-### What is it?
-This [Options Menu](https://github.com/CompCom/OptionsMenu/releases/latest) module gives you the possibility to choose your favorite theme and apply it on your NESCE or SNESCE.<br/>
-It includes all the features of it's predecessor and much more
+`Click the image below to view it on YouTube.`
+[![Theme Selector - Demo](https://i.imgur.com/7JgP6JI.png)](https://youtu.be/3UilWr1NvFA "Theme Selector - Demo")
 
-`Click the image below to view it on YouTube.`<br/>
-[![Theme Selector - Demo](https://i.imgur.com/cnQpCgT.png)](https://youtu.be/yRUbGssu8ko "Theme Selector - Demo")
-### Features
-*  Graphical interface to allow you to select themes
-*  Download themes directly from the internet (**Wi-Fi mod required**)
-*  Theme randomizer (**Off by default**)
-*  Audio randomizer on home folder (**Off by default**)
-*  Set theme per folder (keeping the same the per sub-folder)
-*  Create a theme based your existent theme resources
-*  Custom fonts per theme
-*  Select a theme for the entire system
-*  Select a theme just for the home folder
-*  Custom icons for Option Menu
+## Start here
 
-### Requirements
-*  [Hakchi CE v3.5.0 >=](https://github.com/TeamShinkansen/hakchi2/releases/latest)
-*  [Options Menu v.1.3.4 >=](https://github.com/CompCom/OptionsMenu/releases/latest)
-*  [Hakchi Wi-Fi mod (WPA Supplicant)](https://hakchi.net/hakchi/hmods/wpa-supplicant.hmod)
+1. **[Installation](Installation)** — what you need and how to install it
+2. **[Usage](Usage)** — applying, downloading, adding and deleting themes
+3. **[Settings](Settings)** — every option in the Settings screen
+4. **[Guides](Guides)** — theme and music per folder, audio randomizer, DIY themes, previews
+5. **[FAQ](FAQ)** — common questions and problems
 
-### How do i use it
+## Features
 
-**NAND or USB/SD**
+- **Installed themes grid** — browse your themes by their preview and apply one; the active theme is outlined
+- **Download themes** from an online catalog of 90+ themes, each credited to its author (needs the Wi-Fi mod)
+- **DIY theme** — mix the UI, background, demo characters, pole and colors of the themes you already have, preview it live, then save it as a theme of your own
+- **Theme and music per folder** — give any folder (and Home) its own theme and its own menu music from one screen
+- **Theme randomizer** — a different theme every time you change folder
+- **Audio randomizer** on Home, optionally on every folder
+- Custom fonts per theme
+- Every console and region: NES, Famicom, Famicom Shonen Jump, SNES (USA/EUR) and Super Famicom
 
-- Install Hmod
-- Download the themes and enjoy
+## Coming from Theme Selector 2?
 
-on NAND themes will be on `/var/lib/hakchi/usr/share/themes/your-system`
+- The menu is a new app with a preview grid instead of a text list. It runs on my Options Menu fork, not on CompCom's Options Menu 1.3.4.
+- Theme per folder no longer needs renaming theme folders: assign themes to folders from **Settings → Assign Theme to Folder**. Themes named after a folder, and a theme named `default` for Home, still work.
+- Each folder can have its own menu music (**Music Per Folder**).
+- Downloads come from a new catalog with previews and the author of every theme. The old ModMyClassic theme cloud is gone.
 
-on USB/SD themes will be on `/media/hakchi/themes/your-system`
+## Credits
 
-> **Note:** Where `your-system` changes depending on own mini `nes`, `snes`  or `shonen`
+- [DefKorns](https://github.com/DefKorns)
+- [DanTheMan827](https://github.com/DanTheMan827) — packed.png extractor
+- Theme authors — credited on each theme in the download catalog
 
-### Notes
-Enjoy it as much as i did making it.
-
-### Credits
-- [DefKorns](https://gitlab.com/DefKorns)
-- [DanTheMan827](https://github.com/DanTheMan827) (packed.png extractor)
-
-### Thanks
-- AluCarD
-- [BsLeNuL](https://github.com/bslenul)
-- [CompCom](https://github.com/CompCom)
-- [KMFDManic](https://github.com/KMFDManic)
-- [ModMyClassic](https://modmyclassic.com/)
-- NESminiling0618
-- [Swingflip](https://github.com/swingflip)
-
+Thanks to AluCarD, [BsLeNuL](https://github.com/bslenul), [CompCom](https://github.com/CompCom), [KMFDManic](https://github.com/KMFDManic), [ModMyClassic](https://modmyclassic.com/), NESminiling0618 and [Swingflip](https://github.com/swingflip).
