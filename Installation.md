@@ -16,9 +16,11 @@ In hakchi's settings, turn on **Separate games storage** and **Separate games fo
 ## Option 1: from my Mod Hub (recommended)
 
 1. In hakchi, open **Manage repositories** and add:
-   ```
+
+   ```text
    https://defkorns.github.io/hakchi-repo/
    ```
+
 2. Install **Options Menu** from the hub.
 3. Install **Options Menu - Theme Selector** from the hub.
 4. *(Optional)* Install the Wi-Fi mod.
@@ -30,11 +32,12 @@ New versions show up in the hub automatically.
 1. Download the latest `.hmod` files:
    - Options Menu: [github.com/DefKorns/OptionsMenu/releases](https://github.com/DefKorns/OptionsMenu/releases)
    - Theme Selector: [github.com/DefKorns/om_theme-selector/releases](https://github.com/DefKorns/om_theme-selector/releases) (`om_theme-selector.hmod`)
-2. Either copy them to hakchi's `user_mods` folder:
+2. Put them in hakchi's `user_mods` folder:
 
    ![user_mods](https://i.imgur.com/CJp9H1I.png)
 
-   or drag and drop them onto the hakchi window.
+   You can also drag and drop them onto the hakchi window instead.
+
 3. Install **Options Menu** first, then **Options Menu - Theme Selector**, from **Modules → Install extra modules**:
 
    ![om installation](https://i.imgur.com/fkiTKjf.png)

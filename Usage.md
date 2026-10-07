@@ -38,7 +38,7 @@ You need the [Wi-Fi mod](https://hakchi.net/hakchi/hmods/wpa-supplicant.hmod), a
 4. Select a theme and press **A**. A log shows the download and install; press **B** when it's done.
 5. Go back to **Installed Themes**. The new theme is in the grid, ready to apply.
 
-**All SNES Themes** / **All NES Themes**, the first entry, downloads the whole catalog in one go. It's several hundred MB, so only use it with a USB/SD drive.
+**All SNES Themes** / **All NES Themes**, the first entry, downloads the whole catalog in one go. It's several hundred MB, so it only shows up when a USB/SD drive is connected.
 
 **Clear List** removes the downloaded catalog from the console. It doesn't touch your installed themes.
 
@@ -58,7 +58,7 @@ Without Wi-Fi, copy themes over with hakchi's FTP or straight onto your USB/SD d
 You can copy either:
 
 - a **theme folder** (the one that contains `resources/`), or
-- a **theme package** as published in the catalog, named `SNES.<name>.tar.gz`, `NES.<name>.tar.gz` or `SHONEN.<name>.tar.gz`. It's unpacked automatically. The prefix must match your console: themes are not compatible across consoles.
+- a **theme package** from the catalog, named `SNES.<name>.tar.gz`, `NES.<name>.tar.gz` or `SHONEN.<name>.tar.gz`. It's unpacked automatically. The prefix must match your console: themes are not compatible across consoles. Every catalog package can be downloaded on a PC from the [om-theme-downloads release](https://github.com/DefKorns/om-theme-downloads/releases/tag/themes-v1).
 
 Then open **Themes** and select **Refresh**.
 
