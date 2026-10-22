@@ -12,21 +12,39 @@
 
 In hakchi's settings, turn on **Separate games storage** and **Separate games for multiboot**:
 
-![Hakchi settings](https://i.imgur.com/Nsefv8f.png)
+![Hakchi settings](https://raw.githubusercontent.com/wiki/DefKorns/om_theme-selector/images/hakchi_settings.png)
 
 ## Option 1: from my Mod Hub (recommended)
 
-1. In hakchi, open **Manage repositories** and add:
+1. In hakchi, choose **Modules → Manage mod repositories**:
+
+   ![Manage mod repositories](https://raw.githubusercontent.com/wiki/DefKorns/om_theme-selector/images/store_01_manage_repositories.png)
+
+2. Under **Add New Repository**, enter a name (e.g. `DefKorns Store`) and this URL, then click **Add Repository**:
 
    ```text
    https://defkorns.github.io/hakchi-repo/
    ```
 
-2. Install **Options Menu** from the hub.
-3. Install **Options Menu - Theme Selector** from the hub.
-4. *(Optional)* Install the Wi-Fi mod from KMFDManic's store.
+   ![Add the repository](https://raw.githubusercontent.com/wiki/DefKorns/om_theme-selector/images/store_02_add_repository.png)
 
-New versions show up in the hub automatically.
+3. The hub is now in the **Modules** menu. Open it: **Modules → DefKorns Store**.
+
+   ![Open the store](https://raw.githubusercontent.com/wiki/DefKorns/om_theme-selector/images/store_03_open_store.png)
+
+   ![DefKorns Store](https://raw.githubusercontent.com/wiki/DefKorns/om_theme-selector/images/store_04_welcome.png)
+
+4. In the **Options Menu** tab, select **Options Menu** and click **Download and Install Module**. Pick **Options Menu (compat)** instead if another mod replaces the system `libstdc++`, e.g. RetroArch 1.8.4 Xtreme SC.
+
+   ![Options Menu tab](https://raw.githubusercontent.com/wiki/DefKorns/om_theme-selector/images/store_05_options_menu.png)
+
+5. In the **Options Menu - Addons** tab, select **Options Menu - Theme Selector** and click **Download and Install Module**.
+
+   ![Options Menu - Addons tab](https://raw.githubusercontent.com/wiki/DefKorns/om_theme-selector/images/store_06_addons.png)
+
+6. *(Optional)* Install the Wi-Fi mod from **Modules → KMFDManic Store**.
+
+New versions show up in the hub automatically: each mod's page shows its **Latest Version** next to your **Installed Version**.
 
 ## Option 2: by hand
 
@@ -35,13 +53,13 @@ New versions show up in the hub automatically.
    - Theme Selector: [github.com/DefKorns/om_theme-selector/releases](https://github.com/DefKorns/om_theme-selector/releases) (`om_theme-selector.hmod`)
 2. Put them in hakchi's `user_mods` folder:
 
-   ![user_mods](https://i.imgur.com/CJp9H1I.png)
+   ![user_mods](https://raw.githubusercontent.com/wiki/DefKorns/om_theme-selector/images/hakchi_user_mods.png)
 
    You can also drag and drop them onto the hakchi window instead.
 
 3. Install **Options Menu** first, then **Options Menu - Theme Selector**, from **Modules → Install extra modules**:
 
-   ![om installation](https://i.imgur.com/iRdRQ0u.png)
+   ![om installation](https://raw.githubusercontent.com/wiki/DefKorns/om_theme-selector/images/hakchi_install_modules.png)
 
 ## First run
 

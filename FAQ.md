@@ -60,6 +60,6 @@ The default is to hold **L+R** on a SNES/Super Famicom and **B+Down** on a NES/F
 
 1. In hakchi, choose **Modules → Generate modules report**:
 
-   ![module report](https://i.imgur.com/XU56qXC.png)
+   ![module report](https://raw.githubusercontent.com/wiki/DefKorns/om_theme-selector/images/hakchi_modules_report.png)
 
 2. Open an [issue](https://github.com/DefKorns/om_theme-selector/issues), describe what happened, and attach the report.

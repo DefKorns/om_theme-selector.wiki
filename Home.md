@@ -5,7 +5,7 @@ A graphical theme manager for the NES, SNES, Famicom and Super Famicom Classic c
 **It runs on [my Options Menu fork](https://github.com/DefKorns/OptionsMenu/releases) and is not compatible with any other UI.** Installing it uninstalls Theme Randomizer and Advanced Music Hack, which it replaces.
 
 `Click the image below to view it on YouTube.`
-[![Theme Selector - Demo](https://i.imgur.com/7JgP6JI.png)](https://youtu.be/3UilWr1NvFA "Theme Selector - Demo")
+[![Theme Selector - Demo](https://raw.githubusercontent.com/wiki/DefKorns/om_theme-selector/images/demo_video.png)](https://youtu.be/3UilWr1NvFA "Theme Selector - Demo")
 
 ## Start here
 

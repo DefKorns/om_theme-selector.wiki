@@ -108,11 +108,11 @@ The grid shows `<theme name>.png`, next to the theme folder, as the theme's prev
 2. Connect the console to your PC **with the USB cable**. Taking a screenshot over Wi-Fi can freeze the console and hakchi.
 3. In hakchi, choose **Tools → Take Screenshot** (or press **F8**):
 
-   ![take SS](https://i.imgur.com/4sk8Dql.png)
+   ![take SS](https://raw.githubusercontent.com/wiki/DefKorns/om_theme-selector/images/hakchi_take_screenshot.png)
 
 4. Right-click the screenshot and choose **Save image to file**:
 
-   ![save to file](https://i.imgur.com/sEsJzL2.png)
+   ![save to file](https://raw.githubusercontent.com/wiki/DefKorns/om_theme-selector/images/hakchi_save_screenshot.png)
 
 5. Resize it to **569×320** and save it as PNG, with the same name as the theme folder. For example, the preview of `my_theme/` is `my_theme.png`.
 6. Copy it next to the theme folder, with hakchi's FTP or on your USB/SD drive:
