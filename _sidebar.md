@@ -5,6 +5,8 @@
 - [What you need](Installation#what-you-need)
 - [From the Mod Hub](Installation#option-1-from-my-mod-hub-recommended)
 - [By hand](Installation#option-2-by-hand)
+- [Updating](Installation#updating)
+- [Uninstalling](Installation#uninstalling)
 
 **[Usage](Usage)**
 
@@ -29,5 +31,12 @@
 - [DIY theme](Guides#diy-theme)
 - [Theme previews](Guides#theme-previews)
 - [Custom DIY assets](Guides#custom-diy-assets)
+- [Theme Manager colors](Guides#theme-manager-colors)
+
+**[Making themes](Making-themes)**
+
+- [The theme folder](Making-themes#the-theme-folder)
+- [Fonts](Making-themes#fonts)
+- [Packaging](Making-themes#packaging)
 
 **[FAQ](FAQ)**

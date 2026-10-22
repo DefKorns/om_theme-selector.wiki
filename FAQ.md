@@ -40,6 +40,14 @@ They're unavailable while the active theme is one that adds files the stock menu
 
 It only shows up when your `music_menu` folder has `.wav` files: [Guides → Audio randomizer](Guides#audio-randomizer).
 
+## My settings were turned off after updating
+
+That's expected: updating the mod turns every option in Settings off. Your themes, music and folder assignments are kept. Turn the options back on in **Themes → Settings**.
+
+## Does it work with Console Language?
+
+Yes. After a theme is applied, the Console Language strings and fonts are put back on top of it, so the menu stays in your language.
+
 ## The menu looks broken after applying a theme
 
 Open **Themes → Settings → Reset Settings**. It puts the console back to its original theme and reboots, without deleting your themes. Then please report the theme (see below).

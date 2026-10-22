@@ -13,7 +13,8 @@ A graphical theme manager for the NES, SNES, Famicom and Super Famicom Classic c
 2. **[Usage](Usage)** — applying, downloading, adding and deleting themes
 3. **[Settings](Settings)** — every option in the Settings screen
 4. **[Guides](Guides)** — theme and music per folder, audio randomizer, DIY themes, previews
-5. **[FAQ](FAQ)** — common questions and problems
+5. **[Making themes](Making-themes)** — what goes in a theme folder, and how to package it
+6. **[FAQ](FAQ)** — common questions and problems
 
 ## Features
 
@@ -39,4 +40,4 @@ A graphical theme manager for the NES, SNES, Famicom and Super Famicom Classic c
 - [DanTheMan827](https://github.com/DanTheMan827) — packed.png extractor
 - Theme authors — credited on each theme in the download catalog
 
-Thanks to AluCarD, [BsLeNuL](https://github.com/bslenul), [CompCom](https://github.com/CompCom), [KMFDManic](https://github.com/KMFDManic), [ModMyClassic](https://modmyclassic.com/), NESminiling0618 and [Swingflip](https://github.com/swingflip).
+Thanks to AluCarD, Aranthys, AxelStone, [BsLeNuL](https://github.com/bslenul), [CompCom](https://github.com/CompCom), [KMFDManic](https://github.com/KMFDManic), [ModMyClassic](https://modmyclassic.com/), NESminiling0618 and [Swingflip](https://github.com/swingflip).

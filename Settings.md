@@ -2,7 +2,7 @@
 
 Open **Themes → Settings**. The Settings entry shows up once you've applied a theme at least once.
 
-Each option is a switch: select it and press **A** to turn it on or off. Changes apply the next time the console changes folder or reboots.
+Each option is a switch: select it and press **A** to turn it on or off. Changes apply the next time the console changes folder or reboots. Updating the mod turns every option off again (see [Installation → Updating](Installation#updating)).
 
 ![Settings](https://raw.githubusercontent.com/wiki/DefKorns/om_theme-selector/images/05_settings.png)
 
@@ -42,7 +42,7 @@ As the name says, it only plays on themes that don't bring their own audio. A th
 
 Deletes what your console type can't use: the themes folders and DIY theme assets for the other console types. For example, on a SNES it removes the Famicom Shonen Jump themes folder; on a NES it removes the SNES and Shonen ones and the SNES-only DIY assets.
 
-It only shows up when there's something to clean.
+It runs on its own the first time you open **Themes** after installing or updating, so the entry only shows up if such files turn up again later, e.g. themes copied by hand into another console's folder.
 
 ## Reset Settings
 

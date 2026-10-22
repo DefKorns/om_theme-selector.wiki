@@ -6,6 +6,7 @@
 - [DIY theme](#diy-theme)
 - [Theme previews](#theme-previews)
 - [Custom DIY assets](#custom-diy-assets)
+- [Theme Manager colors](#theme-manager-colors)
 
 ## Theme per folder
 
@@ -89,6 +90,8 @@ Build a theme of your own from pieces of the themes you already have.
 2. Open a category. The first time, *Loading assets...* can take a few minutes: it scans every installed theme for that piece.
 3. Every asset is listed under the name of the theme it comes from. Select one and press **A** (*Asset applied successfully!*).
 
+   Only unique assets are listed: when several themes share the exact same file, it shows up once, under the first theme in alphabetical order. Your own assets (see [Custom DIY assets](#custom-diy-assets)) come before the themes.
+
    ![Base UI assets](https://raw.githubusercontent.com/wiki/DefKorns/om_theme-selector/images/10_diy_category.png)
 
 4. Repeat for the other categories. Pick a new asset to replace one you don't like.
@@ -125,4 +128,8 @@ You can add your own pieces to the DIY categories. This guide doesn't cover maki
 2. Open the folder for the category: `packed` (Base UI), `wall`, `wall_near`, `wall_far`, `mario`, `luigi`, `pole`, or on a NES `packed_nes`, `smb`, `colors_nes`.
 3. Create a folder for your asset, without spaces in its name (e.g. `Fire_Bros`).
 4. Put your sprites in it, named exactly like the originals they replace (for Mario: `mario_run01.png`, `mario_jump01.png`, `mario_look.png`...).
-5. In **DIY Theme**, open that category and select **Refresh** to load your asset.
+5. In **DIY Theme**, open that category and select **Refresh** to load your asset. If it's identical to one a theme already has, it's listed once, under your folder's name.
+
+## Theme Manager colors
+
+The Theme Manager's own screens (not your console themes) take their colors from `/etc/options_menu/theme.cfg`, the same file as the Options Menu. Edit it with hakchi's FTP: each line is `Key=R,G,B` (background, borders, accent, badges...). `ActiveThemeBorder` is the outline of the theme you're using. Delete a line to go back to its default.
